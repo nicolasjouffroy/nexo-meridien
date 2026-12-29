@@ -1,0 +1,8 @@
+*
+!.gitignore
+!README.md
+!index.html
+!apercu.png
+
+!captures/
+!captures/*.png
