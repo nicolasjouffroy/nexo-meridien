@@ -2,7 +2,7 @@
 
 Une page d’accueil en français pour ranger ses favoris, retrouver un site au clavier et garder ses notes à portée de main. NEXO tient dans un seul fichier HTML et fonctionne sans compte ni installation.
 
-[![Amazon de nuit avec la radio et les deux VU-mètres](captures/amazon-nuit.png)](captures/amazon-nuit.png)
+[![Visa · Infinite de jour avec la radio et les deux VU-mètres](captures/visa-jour.png)](captures/visa-jour.png)
 
 *Démonstration avec des favoris fictifs, une radio simulée et des prévisions fictives pour Paris. Clique sur une image pour l’agrandir.*
 
