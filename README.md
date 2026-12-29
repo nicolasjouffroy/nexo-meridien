@@ -150,9 +150,16 @@ L’objectif est de pouvoir copier NEXO sur un autre ordinateur et l’ouvrir di
 
 Le code de NEXO a été généré à 100 % par IA. Les choix de conception et les tests ont été guidés par l’usage quotidien du projet.
 
-## Repères techniques
+Pour utiliser NEXO, ouvre simplement `index.html` dans ton navigateur. Tu peux tout personnaliser depuis les réglages, sans toucher au code.
 
-Le fichier HTML contient les styles, le JavaScript, les icônes et les polices. Aucun outil de compilation requis. Si tu modifies le script intégré, recalcule son empreinte SHA-256 dans la politique de sécurité du contenu (CSP) avant de tester.
+<details>
+<summary>Pour les développeurs · Modifier le code de NEXO</summary>
+
+Le fichier HTML contient les styles, le JavaScript, les icônes et les polices. Aucun outil de compilation n’est nécessaire.
+
+Si tu modifies le JavaScript intégré, recalcule son empreinte SHA-256 et mets à jour la politique de sécurité du contenu (CSP). Sinon, le navigateur bloquera le script modifié.
+
+</details>
 
 Les notices de licence d’IBM Plex, Outfit, Lucide, Feather et SunCalc figurent dans le fichier HTML. Les noms des thèmes désignent des inspirations graphiques sans affiliation avec les marques citées.
 
