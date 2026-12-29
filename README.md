@@ -1,12 +1,24 @@
 # NEXO Méridien
 
-NEXO Méridien est une page d’accueil personnalisable qui réunit favoris, notes et agenda. Son code a été généré à 100 % par IA, à partir de choix de conception et de tests réalisés par une personne.
+**Tes favoris, tes notes et ton agenda dans un seul fichier HTML.** Ouvre-le dans ton navigateur, glisse un lien sur la page et épingle ton premier site. Aucun compte à créer, rien à installer.
 
-Le projet repose sur un principe simple. **Un seul fichier HTML** doit suffire pour ouvrir NEXO dans un navigateur, sans installation ni compte. Les données personnelles restent enregistrées dans le navigateur et peuvent être exportées pour changer de poste. La météo et la radio sont des services en ligne facultatifs.
+[Essayer NEXO en une minute](#démarrer-en-une-minute) · [Explorer les réglages](#personnalisation)
 
 [![Visa · Infinite de jour avec la radio et les deux VU-mètres](captures/visa-jour.png)](captures/visa-jour.png)
 
 *Démonstration avec des favoris fictifs, une radio simulée et des prévisions fictives pour Paris. Clique sur une image pour l’agrandir.*
+
+## Ce que la capture ne montre pas
+
+Passe la souris sur les boutons sous la barre de recherche. La roue des réglages pivote, le crayon s’incline et l’icône de la radio se redessine trait par trait. Puis survole les catégories. Le trait glisse d’un onglet à l’autre et revient sous la catégorie active quand tu t’éloignes.
+
+- **Au clavier**, appuie sur **Espace**, tape quelques lettres et navigue avec les flèches. Un trait suit la vignette sélectionnée pour que tu voies toujours quel site va s’ouvrir avec **Entrée**.
+- **À la souris**, essaie le style **Magnétique** dans **Vignettes → Survol des vignettes**. Approche le pointeur du bord d’une carte dans l’aperçu. Le reflet vient à sa rencontre. Ajuste la diffusion et la longueur de la traînée, puis essaie sur un autre thème.
+- **En musique**, lance une radio et active le **VU-mètre typo**. Les lettres du nom de la station s’animent au rythme du son.
+
+Tu préfères une page plus calme ? Dans **Paramètres → Graphismes**, tu peux réduire les animations de l’interface et désactiver le mouvement du fond.
+
+## Agenda et météo
 
 | Agenda | Météo détaillée |
 | --- | --- |
@@ -132,8 +144,19 @@ Dans **Paramètres → Confidentialité**, tu peux suspendre les services intég
 
 Les liens et recherches Web que tu ouvres contactent les sites choisis. L’import assisté par IA est facultatif. Si tu transmets le fichier préparé à un assistant externe, tu lui communiques les favoris qu’il contient.
 
+## Pourquoi un seul fichier ?
+
+L’objectif est de pouvoir copier NEXO sur un autre ordinateur et l’ouvrir directement. Les favoris et les réglages restent dans le navigateur. Pour les emporter aussi, utilise **Paramètres → Sauvegarde**.
+
+Le code de NEXO a été généré à 100 % par IA. Les choix de conception et les tests ont été guidés par l’usage quotidien du projet.
+
 ## Repères techniques
 
 Le fichier HTML contient les styles, le JavaScript, les icônes et les polices. Aucun outil de compilation requis. Si tu modifies le script intégré, recalcule son empreinte SHA-256 dans la politique de sécurité du contenu (CSP) avant de tester.
 
 Les notices de licence d’IBM Plex, Outfit, Lucide, Feather et SunCalc figurent dans le fichier HTML. Les noms des thèmes désignent des inspirations graphiques sans affiliation avec les marques citées.
+
+
+---
+
+Si NEXO a trouvé sa place dans tes onglets épinglés, une **⭐ Star** en haut de cette page aidera d’autres personnes à le découvrir.
