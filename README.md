@@ -1,6 +1,14 @@
 <p align="center"><img src="logo.svg" width="120" alt="Logo NEXO Méridien"></p>
 <h1 align="center">NEXO Méridien</h1>
 
+> **🌍 English is coming to NEXO Méridien**
+>
+> NEXO brings your bookmarks, notes, calendar, weather and internet radio together in one HTML file. Open it in your browser. No installation or account required.
+>
+> The current release is in French. The first international release will let you switch between French and English, including the menus, settings and built-in guide.
+>
+> Want to know when it’s ready? Select **Watch → Custom → Releases** at the top of this repository or [check the releases page](https://github.com/nicolasjouffroy/nexo-meridien/releases).
+
 **Tes favoris, tes notes et ton agenda dans un seul fichier HTML.** Ouvre-le dans ton navigateur, glisse un lien sur la page et épingle ton premier site. Aucun compte à créer, rien à installer.
 
 [Essayer NEXO en une minute](#démarrer-en-une-minute) · [Explorer les réglages](#personnalisation)
