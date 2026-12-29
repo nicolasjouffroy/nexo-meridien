@@ -1,4 +1,5 @@
-# NEXO Méridien
+<p align="center"><img src="logo.svg" width="120" alt="Logo NEXO Méridien"></p>
+<h1 align="center">NEXO Méridien</h1>
 
 **Tes favoris, tes notes et ton agenda dans un seul fichier HTML.** Ouvre-le dans ton navigateur, glisse un lien sur la page et épingle ton premier site. Aucun compte à créer, rien à installer.
 

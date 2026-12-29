@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="150 310 1300 980" width="1300" height="980">
+<title>NEXO Méridien</title>
+<defs>
+<linearGradient id="ruban" x1="0" y1="0" x2="1" y2="1">
+<stop stop-color="#442deb"/><stop offset=".48" stop-color="#292492"/><stop offset="1" stop-color="#0d162d"/>
+</linearGradient>
+<linearGradient id="pli" x2="0" y2="1">
+<stop stop-color="#080e21"/><stop offset="1" stop-color="#1e2d67"/>
+</linearGradient>
+<linearGradient id="arc" x2="0" y2="1">
+<stop stop-color="#432de7"/><stop offset="1" stop-color="#141d46"/>
+</linearGradient>
+</defs>
+<path fill="url(#pli)" d="M320 480H495V805Q402 836 320 889ZM320 1000Q402 955 495 926V1105A175 175 0 0 1 320 1280Z"/>
+<path fill="url(#pli)" transform="rotate(180 800 800)" d="M320 450H495V674Q402 645 320 600ZM320 711Q402 764 495 795V1105A175 175 0 0 1 320 1280Z"/>
+<path fill="url(#arc)" d="M160 1070C488 695 1112 695 1440 1070C1085 777 515 777 160 1070Z"/>
+<path fill="url(#ruban)" d="M320 320H365Q500 320 590 424L779 647 796 320H804L823 698 1105 1028Q1172 1110 1280 1105V1280H1236Q1100 1280 1009 1173L821 952 804 1280H796L776 902 495 570Q426 490 320 495Z"/>
+<circle cx="960" cy="560" r="70" fill="#f3ce74"/>
+</svg>
