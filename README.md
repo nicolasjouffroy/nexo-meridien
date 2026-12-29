@@ -81,6 +81,15 @@ Le projet repose sur un principe simple. **Un seul fichier HTML** doit suffire p
 | --- | --- |
 | [![Zen clair](captures/zen-clair.png)](captures/zen-clair.png) | [![Zen sombre](captures/zen-sombre.png)](captures/zen-sombre.png) |
 
+## Personnalisation
+
+| Mode clair | Mode sombre |
+| --- | --- |
+| [![Apparence · Thèmes de jour et de nuit, flou et intensité](captures/parametres-apparence.png)](captures/parametres-apparence.png) | [![Vignettes · Formes, espacement et aperçu](captures/parametres-vignettes.png)](captures/parametres-vignettes.png) |
+| **Apparence** · Visa Infinite | **Vignettes** · Google Material 3 |
+| [![Météo · Courbe et simulation de pluie](captures/parametres-meteo.png)](captures/parametres-meteo.png) | [![Graphismes · Profils de performance et animations](captures/parametres-graphismes.png)](captures/parametres-graphismes.png) |
+| **Météo** · Apple Titanium II | **Graphismes** · Atmospheric Glass |
+
 ## Démarrer en une minute
 
 1. Sur GitHub, ouvre [index.html](index.html) et clique sur **Download raw file**. Tu peux aussi choisir **Code → Download ZIP** et extraire l’archive.
