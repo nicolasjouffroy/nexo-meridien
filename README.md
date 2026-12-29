@@ -1,6 +1,8 @@
 # NEXO Méridien
 
-Une page d’accueil en français pour ranger ses favoris, retrouver un site au clavier et garder ses notes à portée de main. NEXO tient dans un seul fichier HTML et fonctionne sans compte ni installation.
+NEXO Méridien est une page d’accueil personnalisable qui réunit favoris, notes et agenda. Son code a été généré à 100 % par IA, à partir de choix de conception et de tests réalisés par une personne.
+
+Le projet repose sur un principe simple. **Un seul fichier HTML** doit suffire pour ouvrir NEXO dans un navigateur, sans installation ni compte. Les données personnelles restent enregistrées dans le navigateur et peuvent être exportées pour changer de poste. La météo et la radio sont des services en ligne facultatifs.
 
 [![Visa · Infinite de jour avec la radio et les deux VU-mètres](captures/visa-jour.png)](captures/visa-jour.png)
 
