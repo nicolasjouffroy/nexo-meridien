@@ -1,189 +1,160 @@
-<p align="center"><img src="logo.svg" width="120" alt="Logo NEXO Méridien"></p>
+<p align="center"><img src="logo.svg" width="120" alt="NEXO Méridien logo"></p>
 <h1 align="center">NEXO Méridien</h1>
 
-**5.0 · Bêta 23**  |  [English](README.en.md) · [Télécharger NEXO](https://github.com/nicolasjouffroy/nexo-meridien/raw/refs/heads/main/index.html) · [Nouveautés](CHANGELOG.md) · [Contribuer](CONTRIBUTING.md)
+**5.0 · Beta 24** · [Français](README.fr.md) · [Download index.html](https://github.com/nicolasjouffroy/nexo-meridien/raw/refs/heads/main/index.html) · [What’s new](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
 
-Français · English · Español · Deutsch · Português do Brasil
+English · Français · Español · Deutsch · Português do Brasil
 
-**Tes favoris, tes notes et ton agenda dans un seul fichier HTML.** Ouvre-le dans ton navigateur, glisse un lien sur la page et épingle ton premier site. Aucun compte à créer, rien à installer.
+A personal start page in one HTML file. Open it in your browser, drag in a link and pin it. Press **Space** to search. No account or build step is required. The code was generated entirely by AI with human direction and testing.
 
-[Essayer NEXO en une minute](#démarrer-en-une-minute) · [Explorer les réglages](#personnalisation)
+![Visa day theme with simulated weather and radio](captures/visa-jour.png)
 
-[![Visa · Infinite de jour avec la radio et les deux VU-mètres](captures/visa-jour.png)](captures/visa-jour.png)
+## What’s new
+Open **Settings → About** to check your version, browse credits and visit the project. **Check for updates** contacts GitHub on demand. You choose when to download.
 
-*Démonstration avec des favoris fictifs, une radio simulée et des prévisions fictives pour Paris. Clique sur une image pour l’agrandir.*
+- Switch between French, English, Spanish, German and Brazilian Portuguese. Choose temperature, clock, calendar and weather units independently. International weather uses the selected city’s time zone. School holidays cover France.
+- Pin tasks alongside bookmarks. Check steps directly in Bento or open the compact panel in the other seven layouts. Priorities and deadlines have separate indicators. Finishing the last step lets you keep the task open.
+- Search colour-coded notes and turn a note into a task. Explore 29 themes, day and night modes, the calendar, internet radio and its audio meters.
 
-## Nouveautés de la version 5.0
+![Tasks with priority indicators](captures/taches-5.png)
 
-**Un lien à traiter plus tard ?** Dépose-le dans la barre de recherche, crée une tâche et épingle-la. En Bento, coche chaque étape depuis l’accueil. Une fois la dernière cochée, tu décides si la tâche est terminée.
-
-[![Tâches et priorités](captures/taches-5.png)](captures/taches-5.png)
-
-| Des notes à retrouver en un coup d’œil | Des langues à installer à la demande |
+| Colour-coded notes | Community languages |
 | --- | --- |
-| [![Notes colorées](captures/notes-5.png)](captures/notes-5.png) | [![Catalogue communautaire](captures/langues-5.png)](captures/langues-5.png) |
+| ![Notes](captures/notes-5.png) | ![Languages](captures/langues-5.png) |
 
-**Personnalisation → Général → Langues communautaires** permet de consulter le catalogue GitHub et d’installer plusieurs traductions. L’italien est en cours de traduction. L’import manuel fonctionne hors ligne. [Proposer une langue](CONTRIBUTING.md) · [Lire les changements et les conseils de migration](CHANGELOG.md)
+## Community languages
+Open the gear menu, then **General → Community languages**. Refresh from GitHub, install a pack and apply. Italian is an early preview with French fallback. You can also [download a JSON language pack](languages/community/) and import it offline. Multiple packs can coexist.
 
-Choisis parmi 29 thèmes et règle séparément la langue, les unités météo et l’horloge. Les captures de la galerie ci-dessous illustrent aussi des versions antérieures.
+## Beyond the screenshots
 
-## Ce que la capture ne montre pas
+Hover over the toolbar to see the gear rotate, the pencil tilt and the radio icon redraw itself. The category highlight follows your pointer and returns to the active tab.
 
-Passe la souris sur les boutons sous la barre de recherche. La roue des réglages pivote, le crayon s’incline et l’icône de la radio se redessine trait par trait. Puis survole les catégories. Le trait glisse d’un onglet à l’autre et revient sous la catégorie active quand tu t’éloignes.
+- Press **Space**, type a few letters and use the arrows. The outline shows which site **Enter** will open.
+- Try the magnetic hover effect in tile settings. Move towards a card edge and adjust the glow and trail to suit your theme.
+- Start a station and turn on the typographic audio meter to see its name move with the sound. Reduce motion and disable background movement under Graphics.
 
-- **Au clavier**, appuie sur **Espace**, tape quelques lettres et navigue avec les flèches. Un trait suit la vignette sélectionnée pour que tu voies toujours quel site va s’ouvrir avec **Entrée**.
-- **À la souris**, essaie le style **Magnétique** dans **Vignettes → Survol des vignettes**. Approche le pointeur du bord d’une carte dans l’aperçu. Le reflet vient à sa rencontre. Ajuste la diffusion et la longueur de la traînée, puis essaie sur un autre thème.
-- **En musique**, lance une radio et active le **VU-mètre typo**. Les lettres du nom de la station s’animent au rythme du son.
+The gallery includes earlier versions with fictional bookmarks and simulated forecasts.
 
-Tu préfères une page plus calme ? Dans **Paramètres → Graphismes**, tu peux réduire les animations de l’interface et désactiver le mouvement du fond.
+## Calendar and weather
 
-## Agenda et météo
-
-| Agenda | Météo détaillée |
+| Calendar | Detailed weather |
 | --- | --- |
-| [![Calendrier et tâches du jour](captures/agenda.png)](captures/agenda.png) | [![Prévisions à quatre jours](captures/meteo.png)](captures/meteo.png) |
+| [![calendar](captures/agenda.png)](captures/agenda.png) | [![weather](captures/meteo.png)](captures/meteo.png) |
 
 <details>
-<summary>Comparer 10 thèmes de jour et de nuit</summary>
+<summary>Compare 10 themes by day and night</summary>
 
 #### Apple · Titanium II
 
-| Jour | Nuit |
+| Day | Night |
 | --- | --- |
-| [![Apple · Titanium II de jour](captures/apple-jour.png)](captures/apple-jour.png) | [![Apple · Titanium II de nuit](captures/apple-nuit.png)](captures/apple-nuit.png) |
+| [![apple day](captures/apple-jour.png)](captures/apple-jour.png) | [![apple night](captures/apple-nuit.png)](captures/apple-nuit.png) |
 
 #### Google · Material 3 Expressive
 
-| Jour | Nuit |
+| Day | Night |
 | --- | --- |
-| [![Google · Material 3 Expressive de jour](captures/google-jour.png)](captures/google-jour.png) | [![Google · Material 3 Expressive de nuit](captures/google-nuit.png)](captures/google-nuit.png) |
+| [![google day](captures/google-jour.png)](captures/google-jour.png) | [![google night](captures/google-nuit.png)](captures/google-nuit.png) |
 
 #### Amazon · Prime
 
-| Jour | Nuit |
+| Day | Night |
 | --- | --- |
-| [![Amazon · Prime de jour](captures/amazon-jour.png)](captures/amazon-jour.png) | [![Amazon · Prime de nuit](captures/amazon-nuit.png)](captures/amazon-nuit.png) |
+| [![amazon day](captures/amazon-jour.png)](captures/amazon-jour.png) | [![amazon night](captures/amazon-nuit.png)](captures/amazon-nuit.png) |
 
 #### Facebook · Social
 
-| Jour | Nuit |
+| Day | Night |
 | --- | --- |
-| [![Facebook · Social de jour](captures/facebook-jour.png)](captures/facebook-jour.png) | [![Facebook · Social de nuit](captures/facebook-nuit.png)](captures/facebook-nuit.png) |
+| [![facebook day](captures/facebook-jour.png)](captures/facebook-jour.png) | [![facebook night](captures/facebook-nuit.png)](captures/facebook-nuit.png) |
 
 #### Microsoft · Fluent 2
 
-| Jour | Nuit |
+| Day | Night |
 | --- | --- |
-| [![Microsoft · Fluent 2 de jour](captures/microsoft-jour.png)](captures/microsoft-jour.png) | [![Microsoft · Fluent 2 de nuit](captures/microsoft-nuit.png)](captures/microsoft-nuit.png) |
+| [![microsoft day](captures/microsoft-jour.png)](captures/microsoft-jour.png) | [![microsoft night](captures/microsoft-nuit.png)](captures/microsoft-nuit.png) |
 
 #### AMD · Ryzen
 
-| Jour | Nuit |
+| Day | Night |
 | --- | --- |
-| [![AMD · Ryzen de jour](captures/amd-jour.png)](captures/amd-jour.png) | [![AMD · Ryzen de nuit](captures/amd-nuit.png)](captures/amd-nuit.png) |
+| [![amd day](captures/amd-jour.png)](captures/amd-jour.png) | [![amd night](captures/amd-nuit.png)](captures/amd-nuit.png) |
 
 #### Visa · Infinite
 
-| Jour | Nuit |
+| Day | Night |
 | --- | --- |
-| [![Visa · Infinite de jour](captures/visa-jour.png)](captures/visa-jour.png) | [![Visa · Infinite de nuit](captures/visa-nuit.png)](captures/visa-nuit.png) |
+| [![visa day](captures/visa-jour.png)](captures/visa-jour.png) | [![visa night](captures/visa-nuit.png)](captures/visa-nuit.png) |
 
 #### IBM · Carbon
 
-| Jour | Nuit |
+| Day | Night |
 | --- | --- |
-| [![IBM · Carbon de jour](captures/ibm-jour.png)](captures/ibm-jour.png) | [![IBM · Carbon de nuit](captures/ibm-nuit.png)](captures/ibm-nuit.png) |
+| [![ibm day](captures/ibm-jour.png)](captures/ibm-jour.png) | [![ibm night](captures/ibm-nuit.png)](captures/ibm-nuit.png) |
 
 #### Atmospheric Glass
 
-| Jour | Nuit |
+| Day | Night |
 | --- | --- |
-| [![Atmospheric Glass de jour](captures/glass-jour.png)](captures/glass-jour.png) | [![Atmospheric Glass de nuit](captures/glass-nuit.png)](captures/glass-nuit.png) |
+| [![glass day](captures/glass-jour.png)](captures/glass-jour.png) | [![glass night](captures/glass-nuit.png)](captures/glass-nuit.png) |
 
 #### Atlas
 
-| Jour | Nuit |
+| Day | Night |
 | --- | --- |
-| [![Atlas de jour](captures/atlas-jour.png)](captures/atlas-jour.png) | [![Atlas de nuit](captures/atlas-nuit.png)](captures/atlas-nuit.png) |
+| [![atlas day](captures/atlas-jour.png)](captures/atlas-jour.png) | [![atlas night](captures/atlas-nuit.png)](captures/atlas-nuit.png) |
 
 </details>
 
-| Zen · Jour | Zen · Nuit |
+| Zen · Day | Zen · Night |
 | --- | --- |
-| [![Zen clair](captures/zen-clair.png)](captures/zen-clair.png) | [![Zen sombre](captures/zen-sombre.png)](captures/zen-sombre.png) |
+| [![zen light](captures/zen-light.png)](captures/zen-light.png) | [![zen dark](captures/zen-dark.png)](captures/zen-dark.png) |
 
-## Personnalisation
+## Customisation
 
-| Mode clair | Mode sombre |
+| Mode light | Mode dark |
 | --- | --- |
-| [![Apparence · Thèmes de jour et de nuit, flou et intensité](captures/parametres-apparence.png)](captures/parametres-apparence.png) | [![Vignettes · Formes, espacement et aperçu](captures/parametres-vignettes.png)](captures/parametres-vignettes.png) |
-| **Apparence** · Visa Infinite | **Vignettes** · Google Material 3 |
-| [![Météo · Courbe et simulation de pluie](captures/parametres-meteo.png)](captures/parametres-meteo.png) | [![Graphismes · Profils de performance et animations](captures/parametres-graphismes.png)](captures/parametres-graphismes.png) |
-| **Météo** · Apple Titanium II | **Graphismes** · Atmospheric Glass |
+| [![Settings appearance](captures/parametres-apparence.png)](captures/parametres-apparence.png) | [![Settings tiles](captures/parametres-vignettes.png)](captures/parametres-vignettes.png) |
+| **Appearance** · Visa Infinite | **Tiles** · Google Material 3 |
+| [![Settings weather](captures/parametres-meteo.png)](captures/parametres-meteo.png) | [![Settings graphics](captures/parametres-graphismes.png)](captures/parametres-graphismes.png) |
+| **Weather** · Apple Titanium II | **Graphics** · Atmospheric Glass |
 
-## Démarrer en une minute
+## Start in a minute
 
-1. Sur GitHub, ouvre [index.html](index.html) et clique sur **Download raw file**. Tu peux aussi choisir **Code → Download ZIP** et extraire l’archive.
-2. Ouvre le fichier HTML dans ton navigateur. Garde-le au même emplacement pour retrouver plus facilement tes réglages.
-3. Fais glisser un lien depuis une autre fenêtre sur NEXO. Vérifie le nom et l’adresse, coche **Épingler**, puis clique sur **Enregistrer**.
-4. Appuie sur **Espace**, tape quelques lettres, choisis une vignette avec les flèches et valide avec **Entrée**.
+1. Open [index.html](index.html) and choose **Download raw file**, or extract **Code → Download ZIP**.
+2. Open the HTML file in a browser. Keep it at the same path to help preserve local settings.
+3. Drag a link from another window, check the name and URL, pin it and save.
+4. Press **Space** to search and **Enter** to launch a site. The **?** button opens the searchable guide.
 
-Le bouton **?** sous la recherche ouvre le guide. Tu peux aussi saisir `/ guide`.
+## Try it
+Import bookmarks under Backup, click an empty area to return to pinned items, or switch between List, Columns and Bento. Select a city and use solar day/night switching under Appearance. Drop a URL on the search bar to make a task. Try `100 km in mi` or `/ zen` and press Escape to return.
 
-## À essayer
+## Updating safely
+Export a JSON backup before moving or replacing the HTML. Browser storage depends on the browser and file location. Importing a profile replaces local data. Backups include personal links, notes, tasks, preferences and installed languages. Keep them private.
 
-| Pour… | Essaie… |
+Weather, news, radio and catalogue updates use external services. Refreshing the catalogue contacts GitHub. Offline mode leaves the built-in languages and manual imports available.
+
+| Feature | External services |
 | --- | --- |
-| Retrouver tes favoris existants | Paramètres → Sauvegarde → Importer favoris |
-| Revenir aux épinglés | Clique dans le vide sous la grille |
-| Changer la présentation | Choisis parmi huit vues, dont Liste, Colonnes et Bento |
-| Adapter les couleurs au soleil | Choisis une ville puis Apparence → Automatique · Soleil |
-| Ajouter un rappel au carnet | Saisis `/ tâche Rendre les livres` |
-| Calculer sans connexion | Saisis `20% de 85` ou `100 km en mi` |
-| Afficher l’horloge en grand | Saisis `/ zen`, puis Échap pour revenir |
+| City search | geo.api.gouv.fr and Open-Meteo Geocoding |
+| Forecast and chart | MET Norway and Open-Meteo receive the selected coordinates |
+| Radio | Radio Browser directory and the selected station |
+| News | Franceinfo and the French Ministry of Economy |
+| Version checks and language updates | GitHub on request |
 
-## Données et confidentialité
+Links and web searches contact their destinations. If you send a bookmark file to an external AI assistant for import help, you share its contents with that provider.
 
-Les favoris, notes, tâches et préférences sont conservés dans le stockage local du navigateur. Il n’y a pas de synchronisation automatique entre appareils. Avec un fichier local, le comportement du stockage peut varier selon le navigateur et le chemin du fichier.
+## Why one file?
 
-**Avant toute mise à jour**, utilise **Paramètres → Sauvegarde → Sauvegarder en JSON**. Pour restaurer tes données, choisis **Importer un JSON**. La restauration remplace les données locales. L’import de favoris, lui, ajoute des liens.
-
-Les sauvegardes JSON et les copies HTML personnelles contiennent des données en clair. Garde-les privées. Pour partager NEXO, choisis **Exporter la version vierge**.
-
-### Services en ligne
-
-Dans **Paramètres → Confidentialité**, tu peux suspendre les services intégrés avec le mode hors ligne ou gérer leurs autorisations séparément.
-
-| Fonction | Services contactés |
-| --- | --- |
-| Recherche de ville | geo.api.gouv.fr et Open-Meteo Geocoding |
-| Actualisation du catalogue et installation en ligne | GitHub, sur demande |
-| Prévisions et courbe météo | MET Norway et Open-Meteo, avec les coordonnées de la commune |
-| Radio mondiale | Radio Browser pour l’annuaire et les stations pour l’audio |
-| Actualités | Franceinfo et ministère de l’Économie |
-
-Les liens et recherches Web que tu ouvres contactent les sites choisis. L’import assisté par IA est facultatif. Si tu transmets le fichier préparé à un assistant externe, tu lui communiques les favoris qu’il contient.
-
-## Pourquoi un seul fichier ?
-
-L’objectif est de pouvoir copier NEXO sur un autre ordinateur et l’ouvrir directement. Les favoris et les réglages restent dans le navigateur. Pour les emporter aussi, utilise **Paramètres → Sauvegarde**.
-
-Le code de NEXO a été généré à 100 % par IA. Les choix de conception et les tests ont été guidés par l’usage quotidien du projet.
-
-Pour utiliser NEXO, ouvre simplement `index.html` dans ton navigateur. Tu peux tout personnaliser depuis les réglages, sans toucher au code.
+Copy the HTML to another computer and open it directly. Transfer your data separately with a private JSON backup. To share the app, export a blank copy.
 
 <details>
-<summary>Pour les développeurs · Modifier le code de NEXO</summary>
+<summary>Developer notes</summary>
 
-Le fichier HTML contient les styles, le JavaScript, les icônes et les polices. Aucun outil de compilation n’est nécessaire.
-
-Si tu modifies le JavaScript intégré, recalcule son empreinte SHA-256 et mets à jour la politique de sécurité du contenu (CSP). Sinon, le navigateur bloquera le script modifié.
+Styles, JavaScript, icons and fonts are embedded. Recalculate the script’s SHA-256 digest in the Content Security Policy after editing JavaScript. For each publication, increment the build in version.json and the matching comparison in the About tab.
 
 </details>
 
-Les notices de licence d’IBM Plex, Outfit, Lucide, Feather et SunCalc figurent dans le fichier HTML. Les noms des thèmes désignent des inspirations graphiques sans affiliation avec les marques citées.
+The HTML includes licence notices for IBM Plex, Outfit, Lucide, Feather and SunCalc. Theme names describe design inspirations. The project is independent of those brands.
 
-
----
-
-Si NEXO a trouvé sa place dans tes onglets épinglés, une **⭐ Star** en haut de cette page aidera d’autres personnes à le découvrir.
+If NEXO earned a spot in your pinned tabs, a **GitHub star** helps other people discover it.

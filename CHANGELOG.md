@@ -1,21 +1,26 @@
-# NEXO Méridien 5.0 · Bêta 23
+# NEXO Méridien 5.0 · Beta 24
 
-Avant la mise à jour, sauvegarde tes données en JSON depuis ton ancienne version. Garde cette copie privée. Dans la nouvelle version, ouvre **Personnalisation → Sauvegarde → Importer un JSON**. L’import remplace le profil local.
+[Français](CHANGELOG.fr.md) · [Home](README.md)
 
-## Langues et formats
-- Français, anglais, espagnol, allemand et portugais du Brésil intégrés. Certains textes peuvent encore apparaître en français.
-- Température, horloge 12 ou 24 heures, date, vent, précipitations et premier jour de la semaine se règlent indépendamment de la langue.
-- Recherche de villes à l’international. Les prévisions suivent le fuseau de la ville. L’horloge principale garde celui de l’ordinateur. Les vacances scolaires restent françaises.
-- La Bêta 23 permet de conserver plusieurs langues communautaires. Le catalogue indique le contributeur, la couverture et la compatibilité. Une révision plus récente propose une mise à jour. L’italien est une ébauche de 123 entrées sur 1 139. Les textes manquants utilisent le français.
+## Beta 24
+The new About tab brings together the project logo, credits, contribution links and a manual version check. It reads version.json from GitHub on request. Offline mode blocks the check. Downloads remain manual. Project documentation is available in English and French.
 
-## Tâches et notes
-- Dépose un lien dans la barre de recherche pour créer une tâche. Les adresses deviennent des liens cliquables dans le carnet.
-- L’onglet Tâches regroupe les priorités, échéances, répétitions, descriptions, liens et étapes. Les filtres distinguent les tâches en retard et celles à venir.
-- Épingle une tâche à côté de tes applications. En Bento, coche les étapes directement sur une colonne. Dans les sept autres vues, ouvre le panneau de la vignette. À la dernière étape, choisis de terminer la tâche ou de la laisser ouverte.
-- Enregistrer et fermer conserve le statut de la tâche. Les urgences disposent d’un signal lumineux désactivable dans Graphismes.
-- Recherche dans le carnet, notes colorées, mise en forme, agrandissement et copie vers une tâche. Les champs et boutons de fermeture ont été réalignés.
+## Through Beta 23
+Before updating, export your old profile to JSON. Keep the file private. Importing it in the new version replaces the local profile.
 
-## Sauvegarde et confidentialité
-- Depuis la Bêta 22, la sauvegarde inclut la langue, les formats et la demande de reprise radio. La Bêta 23 y ajoute les dictionnaires installés. Une ancienne sauvegarde sans réglages linguistiques conserve ceux du navigateur de destination.
-- L’import accepte des fichiers jusqu’à 20 Mo. Certains logos incompatibles peuvent être remplacés. Jusqu’à 120 favoris radio valides sont restaurés. Les caches temporaires restent sur l’appareil.
-- Après import, les actualités restent désactivées. Vérifie les autorisations météo. La reprise radio demande une action avant la lecture.
+### Languages and formats
+- Five built-in languages. Some labels may still appear in French. Temperature, clock, date, wind, rainfall and the first day of the week can be set independently.
+- International weather follows the selected city’s time zone. The dashboard clock follows your computer. School holidays cover France.
+- Beta 23 stores multiple community dictionaries. The catalogue shows contributors, coverage, compatibility and updates. Italian includes 123 of 1,139 entries with French fallback.
+
+### Tasks and notes
+- Drop a link on the search bar to create a task. Links in the notebook are clickable.
+- Organise tasks by priority, deadline and recurrence. Add descriptions, links and steps. Filter overdue and upcoming work.
+- Pin tasks beside bookmarks. In Bento, check steps directly in one column. The other seven layouts use a compact panel. The last step offers a choice to finish or leave the task open.
+- Save and close preserves task status. Urgent tasks have an optional pulse under Graphics.
+- Search the notebook, colour notes, format text, expand a note or copy it to a task. Note fields and dialog controls have improved spacing.
+
+### Backup and privacy
+- Beta 22 added language preferences, regional formats and the radio resume prompt to backups. Beta 23 also stores installed dictionaries. Older files without language preferences retain the destination browser’s settings.
+- Imports accept files up to 20 MB. Incompatible logos may be replaced. Up to 120 valid radio favourites are restored. Temporary caches stay on the device.
+- News remains disabled after import. Review weather permissions. Resuming radio playback requires user action.

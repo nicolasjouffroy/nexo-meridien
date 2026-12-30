@@ -1,0 +1,28 @@
+# NEXO Méridien 5.0 · Bêta 24
+
+[English](CHANGELOG.md) · [Accueil](README.fr.md)
+
+## Bêta 24
+La nouvelle rubrique À propos réunit le logo, les crédits, les liens de contribution et la vérification manuelle de version. Cette dernière consulte version.json sur GitHub à la demande. Elle est désactivée hors ligne. La documentation est maintenant disponible en anglais et en français.
+
+## Jusqu’à la Bêta 23
+
+Avant la mise à jour, sauvegarde tes données en JSON depuis ton ancienne version. Garde cette copie privée. Dans la nouvelle version, ouvre **Personnalisation → Sauvegarde → Importer un JSON**. L’import remplace le profil local.
+
+## Langues et formats
+- Français, anglais, espagnol, allemand et portugais du Brésil intégrés. Certains textes peuvent encore apparaître en français.
+- Température, horloge 12 ou 24 heures, date, vent, précipitations et premier jour de la semaine se règlent indépendamment de la langue.
+- Recherche de villes à l’international. Les prévisions suivent le fuseau de la ville. L’horloge principale garde celui de l’ordinateur. Les vacances scolaires restent françaises.
+- La Bêta 23 permet de conserver plusieurs langues communautaires. Le catalogue indique le contributeur, la couverture et la compatibilité. Une révision plus récente propose une mise à jour. L’italien est une ébauche de 123 entrées sur 1 139. Les textes manquants utilisent le français.
+
+## Tâches et notes
+- Dépose un lien dans la barre de recherche pour créer une tâche. Les adresses deviennent des liens cliquables dans le carnet.
+- L’onglet Tâches regroupe les priorités, échéances, répétitions, descriptions, liens et étapes. Les filtres distinguent les tâches en retard et celles à venir.
+- Épingle une tâche à côté de tes applications. En Bento, coche les étapes directement sur une colonne. Dans les sept autres vues, ouvre le panneau de la vignette. À la dernière étape, choisis de terminer la tâche ou de la laisser ouverte.
+- Enregistrer et fermer conserve le statut de la tâche. Les urgences disposent d’un signal lumineux désactivable dans Graphismes.
+- Recherche dans le carnet, notes colorées, mise en forme, agrandissement et copie vers une tâche. Les champs et boutons de fermeture ont été réalignés.
+
+## Sauvegarde et confidentialité
+- Depuis la Bêta 22, la sauvegarde inclut la langue, les formats et la demande de reprise radio. La Bêta 23 y ajoute les dictionnaires installés. Une ancienne sauvegarde sans réglages linguistiques conserve ceux du navigateur de destination.
+- L’import accepte des fichiers jusqu’à 20 Mo. Certains logos incompatibles peuvent être remplacés. Jusqu’à 120 favoris radio valides sont restaurés. Les caches temporaires restent sur l’appareil.
+- Après import, les actualités restent désactivées. Vérifie les autorisations météo. La reprise radio demande une action avant la lecture.

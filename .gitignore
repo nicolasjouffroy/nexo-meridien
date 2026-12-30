@@ -22,3 +22,8 @@
 !languages/pt-BR.json
 !languages/community/
 !languages/community/*.json
+!README.fr.md
+!CHANGELOG.fr.md
+!CONTRIBUTING.fr.md
+!languages/README.fr.md
+!version.json
