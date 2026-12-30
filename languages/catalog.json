@@ -1,0 +1,14 @@
+{
+  "entries": [
+    {
+      "locale": "it",
+      "author": "NEXO",
+      "name": "Italiano",
+      "count": 123,
+      "keys": 1139,
+      "schema": 1,
+      "revision": 1,
+      "nexo": "5.0"
+    }
+  ]
+}

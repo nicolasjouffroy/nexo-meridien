@@ -6,3 +6,19 @@
 
 !captures/
 !captures/*.png
+
+!logo.svg
+!CHANGELOG.md
+!CONTRIBUTING.md
+!README.en.md
+!languages/
+!languages/README.md
+!languages/catalog.json
+!languages/template.json
+!languages/fr.json
+!languages/en.json
+!languages/es.json
+!languages/de.json
+!languages/pt-BR.json
+!languages/community/
+!languages/community/*.json

@@ -1,13 +1,9 @@
 <p align="center"><img src="logo.svg" width="120" alt="Logo NEXO Méridien"></p>
 <h1 align="center">NEXO Méridien</h1>
 
-> **🌍 English is coming to NEXO Méridien**
->
-> NEXO brings your bookmarks, notes, calendar, weather and internet radio together in one HTML file. Open it in your browser. No installation or account required.
->
-> The current release is in French. The first international release will let you switch between French and English, including the menus, settings and built-in guide.
->
-> Want to know when it’s ready? Select **Watch → Custom → Releases** at the top of this repository or [check the releases page](https://github.com/nicolasjouffroy/nexo-meridien/releases).
+**5.0 · Bêta 23**  |  [English](README.en.md) · [Télécharger NEXO](https://github.com/nicolasjouffroy/nexo-meridien/raw/refs/heads/main/index.html) · [Nouveautés](CHANGELOG.md) · [Contribuer](CONTRIBUTING.md)
+
+Français · English · Español · Deutsch · Português do Brasil
 
 **Tes favoris, tes notes et ton agenda dans un seul fichier HTML.** Ouvre-le dans ton navigateur, glisse un lien sur la page et épingle ton premier site. Aucun compte à créer, rien à installer.
 
@@ -16,6 +12,20 @@
 [![Visa · Infinite de jour avec la radio et les deux VU-mètres](captures/visa-jour.png)](captures/visa-jour.png)
 
 *Démonstration avec des favoris fictifs, une radio simulée et des prévisions fictives pour Paris. Clique sur une image pour l’agrandir.*
+
+## Nouveautés de la version 5.0
+
+**Un lien à traiter plus tard ?** Dépose-le dans la barre de recherche, crée une tâche et épingle-la. En Bento, coche chaque étape depuis l’accueil. Une fois la dernière cochée, tu décides si la tâche est terminée.
+
+[![Tâches et priorités](captures/taches-5.png)](captures/taches-5.png)
+
+| Des notes à retrouver en un coup d’œil | Des langues à installer à la demande |
+| --- | --- |
+| [![Notes colorées](captures/notes-5.png)](captures/notes-5.png) | [![Catalogue communautaire](captures/langues-5.png)](captures/langues-5.png) |
+
+**Personnalisation → Général → Langues communautaires** permet de consulter le catalogue GitHub et d’installer plusieurs traductions. L’italien est en cours de traduction. L’import manuel fonctionne hors ligne. [Proposer une langue](CONTRIBUTING.md) · [Lire les changements et les conseils de migration](CHANGELOG.md)
+
+Choisis parmi 29 thèmes et règle séparément la langue, les unités météo et l’horloge. Les captures de la galerie ci-dessous illustrent aussi des versions antérieures.
 
 ## Ce que la capture ne montre pas
 
@@ -146,7 +156,8 @@ Dans **Paramètres → Confidentialité**, tu peux suspendre les services intég
 
 | Fonction | Services contactés |
 | --- | --- |
-| Recherche de commune | geo.api.gouv.fr |
+| Recherche de ville | geo.api.gouv.fr et Open-Meteo Geocoding |
+| Actualisation du catalogue et installation en ligne | GitHub, sur demande |
 | Prévisions et courbe météo | MET Norway et Open-Meteo, avec les coordonnées de la commune |
 | Radio mondiale | Radio Browser pour l’annuaire et les stations pour l’audio |
 | Actualités | Franceinfo et ministère de l’Économie |
