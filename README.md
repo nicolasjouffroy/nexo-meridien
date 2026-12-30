@@ -1,5 +1,14 @@
-<p align="center"><img src="logo.svg" width="120" alt="NEXO Méridien logo"></p>
+<p align="center">
+  <img src="logo.svg" width="120" alt="NEXO Méridien logo">
+</p>
+
 <h1 align="center">NEXO Méridien</h1>
+
+<p align="center">
+  <a href="https://nicolasjouffroy.github.io/nexo-meridien/">
+    <strong>🚀 Try NEXO online / Essayer NEXO en ligne</strong>
+  </a>
+</p>
 
 **5.0 · Beta 24** · [Français](README.fr.md) · [Download index.html](https://github.com/nicolasjouffroy/nexo-meridien/raw/refs/heads/main/index.html) · [What’s new](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
 
