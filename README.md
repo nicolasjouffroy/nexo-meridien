@@ -11,7 +11,7 @@
   <strong>🖥️ Desktop only · Ordinateur de bureau uniquement</strong>
 </p>
 
-**5.0 · Beta 24** · [Français](README.fr.md) · [Download index.html](https://github.com/nicolasjouffroy/nexo-meridien/raw/refs/heads/main/index.html) · [What’s new](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
+**5.0 · Beta 25** · [Français](README.fr.md) · [Download index.html](https://github.com/nicolasjouffroy/nexo-meridien/raw/refs/heads/main/index.html) · [What’s new](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
 
 English · Français · Español · Deutsch · Português do Brasil
 
@@ -20,6 +20,15 @@ A personal start page in one HTML file. Open it in your browser, drag in a link 
 ![Visa day theme with simulated weather and radio](captures/visa-jour.png)
 
 ## What’s new
+### Beta 25
+
+- **Color studio** — Build a three-color gradient in Manual, choose a harmony or try Inspiration. Lock a color to keep its exact hex value while generating new palettes.
+- **Background and banner** — Try Plasma, Orbital or Silk with Glass, Grain, Dither, Halftone and Gradient effects. Set the speed or pause motion.
+- **Radio** — The visual equalizer maps six frequency bands to motion. Adjust sensitivity, attack and release without changing the audio.
+- **Weather** — Choose the number of forecast days and set past and future hours independently on the chart.
+- **Windows** — Move and resize Settings to see the background as you adjust it.
+
+### Other features
 Open **Settings → About** to check your version, browse credits and visit the project. **Check for updates** contacts GitHub on demand. You choose when to download.
 
 - Switch between French, English, Spanish, German and Brazilian Portuguese. Choose temperature, clock, calendar and weather units independently. International weather uses the selected city’s time zone. School holidays cover France.

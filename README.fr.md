@@ -6,7 +6,7 @@
   <strong>🖥️ Ordinateur de bureau uniquement</strong>
 </p>
 
-**5.0 · Bêta 24**  |  [English](README.md) · [Télécharger NEXO](https://github.com/nicolasjouffroy/nexo-meridien/raw/refs/heads/main/index.html) · [Nouveautés](CHANGELOG.fr.md) · [Contribuer](CONTRIBUTING.fr.md)
+**5.0 · Bêta 25**  |  [English](README.md) · [Télécharger NEXO](https://github.com/nicolasjouffroy/nexo-meridien/raw/refs/heads/main/index.html) · [Nouveautés](CHANGELOG.fr.md) · [Contribuer](CONTRIBUTING.fr.md)
 
 Français · English · Español · Deutsch · Português do Brasil
 
@@ -19,6 +19,15 @@ Français · English · Español · Deutsch · Português do Brasil
 *Démonstration avec des favoris fictifs, une radio simulée et des prévisions fictives pour Paris. Clique sur une image pour l’agrandir.*
 
 ## Nouveautés de la version 5.0
+### Bêta 25
+
+- **Studio couleur** — Compose un dégradé à trois couleurs en mode Manuel, choisis une harmonie ou explore Inspiration. Verrouille une couleur pour conserver son code exact en générant d’autres palettes.
+- **Fonds et bandeau** — Essaie Plasma, Orbital ou Soie avec les effets Verre, Grain, Tramage, Demi-teinte et Dégradé. Ajuste la vitesse ou mets le mouvement en pause.
+- **Radio** — L’égaliseur visuel répartit les réactions sur six bandes, des graves aux aigus. Règle la sensibilité, l’attaque et le relâchement sans modifier le son.
+- **Météo** — Choisis le nombre de jours de prévision et règle séparément les heures passées et futures sur la courbe.
+- **Fenêtres** — Déplace et redimensionne la fenêtre de personnalisation pour voir le fond pendant tes réglages.
+
+### Autres fonctionnalités
 
 Dans **Personnalisation → À propos**, retrouve la version installée, les crédits et les liens du projet. Clique sur **Vérifier les mises à jour** pour comparer ta version avec celle de GitHub. Le téléchargement reste manuel. [Catalogue des langues](languages/README.fr.md)
 

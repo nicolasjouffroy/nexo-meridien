@@ -1,6 +1,16 @@
-# NEXO Méridien 5.0 · Bêta 24
+# NEXO Méridien 5.0 · Bêta 25
 
 [English](CHANGELOG.md) · [Accueil](README.fr.md)
+
+## Bêta 25
+
+- **Studio couleur** — Compose un dégradé à trois couleurs en mode Manuel, choisis une harmonie ou explore Inspiration. Verrouille une couleur pour conserver son code exact en générant d’autres palettes.
+- **Fonds et bandeau** — Essaie Plasma, Orbital ou Soie avec les effets Verre, Grain, Tramage, Demi-teinte et Dégradé. Ajuste la vitesse ou mets le mouvement en pause.
+- **Radio** — L’égaliseur visuel répartit les réactions sur six bandes, des graves aux aigus. Règle la sensibilité, l’attaque et le relâchement sans modifier le son.
+- **Météo** — Choisis le nombre de jours de prévision et règle séparément les heures passées et futures sur la courbe.
+- **Fenêtres** — Déplace et redimensionne la fenêtre de personnalisation pour voir le fond pendant tes réglages.
+
+Les formes complexes et les effets tramés ont été optimisés. Les curseurs sont alignés et les pistes verticales de l’égaliseur sont visibles. La régénération automatique au rythme de la musique a été retirée pour préserver la fluidité. Les ondes musicales restent disponibles.
 
 ## Bêta 24
 La nouvelle rubrique À propos réunit le logo, les crédits, les liens de contribution et la vérification manuelle de version. Cette dernière consulte version.json sur GitHub à la demande. Elle est désactivée hors ligne. La documentation est maintenant disponible en anglais et en français.

@@ -1,6 +1,16 @@
-# NEXO Méridien 5.0 · Beta 24
+# NEXO Méridien 5.0 · Beta 25
 
 [Français](CHANGELOG.fr.md) · [Home](README.md)
+
+## Beta 25
+
+- **Color studio** — Build a three-color gradient in Manual, choose a harmony or try Inspiration. Lock a color to keep its exact hex value while generating new palettes.
+- **Background and banner** — Try Plasma, Orbital or Silk with Glass, Grain, Dither, Halftone and Gradient effects. Set the speed or pause motion.
+- **Radio** — The visual equalizer maps six frequency bands to motion. Adjust sensitivity, attack and release without changing the audio.
+- **Weather** — Choose the number of forecast days and set past and future hours independently on the chart.
+- **Windows** — Move and resize Settings to see the background as you adjust it.
+
+Complex shapes and dotted effects have been optimized. Sliders now line up and vertical equalizer tracks are visible. Automatic beat-driven regeneration was removed to reduce stuttering. Music-reactive waves remain available.
 
 ## Beta 24
 The new About tab brings together the project logo, credits, contribution links and a manual version check. It reads version.json from GitHub on request. Offline mode blocks the check. Downloads remain manual. Project documentation is available in English and French.
