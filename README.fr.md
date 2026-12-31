@@ -1,6 +1,11 @@
 <p align="center"><img src="logo.svg" width="120" alt="Logo NEXO Méridien"></p>
 <h1 align="center">NEXO Méridien</h1>
 
+<p align="center">
+  <a href="https://nicolasjouffroy.github.io/nexo-meridien/"><strong>🚀 Essayer NEXO en ligne</strong></a><br>
+  <strong>🖥️ Ordinateur de bureau uniquement</strong>
+</p>
+
 **5.0 · Bêta 24**  |  [English](README.md) · [Télécharger NEXO](https://github.com/nicolasjouffroy/nexo-meridien/raw/refs/heads/main/index.html) · [Nouveautés](CHANGELOG.fr.md) · [Contribuer](CONTRIBUTING.fr.md)
 
 Français · English · Español · Deutsch · Português do Brasil
