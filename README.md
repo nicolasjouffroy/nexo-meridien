@@ -131,6 +131,27 @@ The gallery includes earlier versions with fictional bookmarks and simulated for
 
 ## Customisation
 
+### Color studio
+
+**Harmony** · Pick a hue on the wheel to create an analogous gradient.
+
+![Harmony · Pick a hue on the wheel to create an analogous gradient.](captures/studio-harmony-en.png)
+
+<details>
+<summary>Explore Manual and Inspiration</summary>
+
+**Manual** · Set the RGB values for each gradient stop.
+
+![Manual · Set the RGB values for each gradient stop.](captures/studio-manual-en.png)
+
+**Inspiration** · Lock the starting violet and generate a new triadic palette.
+
+![Inspiration · Lock the starting violet and generate a new triadic palette.](captures/studio-inspiration-en.png)
+
+</details>
+
+### Themes
+
 | Mode light | Mode dark |
 | --- | --- |
 | [![Settings appearance](captures/parametres-apparence.png)](captures/parametres-apparence.png) | [![Settings tiles](captures/parametres-vignettes.png)](captures/parametres-vignettes.png) |

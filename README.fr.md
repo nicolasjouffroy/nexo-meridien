@@ -130,6 +130,27 @@ Tu préfères une page plus calme ? Dans **Paramètres → Graphismes**, tu peux
 
 ## Personnalisation
 
+### Studio couleur
+
+**Harmonie** · Choisis une teinte sur la roue pour créer un dégradé de couleurs analogues.
+
+![Harmonie · Choisis une teinte sur la roue pour créer un dégradé de couleurs analogues.](captures/studio-harmony-fr.png)
+
+<details>
+<summary>Voir les modes Manuel et Inspiration</summary>
+
+**Manuel** · Règle les valeurs RVB de chaque couleur du dégradé.
+
+![Manuel · Règle les valeurs RVB de chaque couleur du dégradé.](captures/studio-manual-fr.png)
+
+**Inspiration** · Verrouille le violet de départ et génère une nouvelle palette en triade.
+
+![Inspiration · Verrouille le violet de départ et génère une nouvelle palette en triade.](captures/studio-inspiration-fr.png)
+
+</details>
+
+### Thèmes
+
 | Mode clair | Mode sombre |
 | --- | --- |
 | [![Apparence · Thèmes de jour et de nuit, flou et intensité](captures/parametres-apparence.png)](captures/parametres-apparence.png) | [![Vignettes · Formes, espacement et aperçu](captures/parametres-vignettes.png)](captures/parametres-vignettes.png) |
