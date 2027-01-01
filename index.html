@@ -1,5 +1,5 @@
 <!doctype html><html lang="fr"><meta charset=utf-8>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-lEnMZsTWxbH6Zagb4T4+/odtx5O/sPV8r1Sz26LRBas='; script-src-attr 'none'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src https: http:; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/version.json https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/languages/ https://www.franceinfo.fr https://www.economie.gouv.fr https://api.met.no https://api.open-meteo.com https://geocoding-api.open-meteo.com https://geo.api.gouv.fr https://de1.api.radio-browser.info https://fr1.api.radio-browser.info https://at1.api.radio-browser.info">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-IStJmisuim2qMrX3LYRWxXICzPZX8MZefcr3MJO+egg='; script-src-attr 'none'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src https: http:; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/version.json https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/languages/ https://www.franceinfo.fr https://www.economie.gouv.fr https://api.met.no https://api.open-meteo.com https://geocoding-api.open-meteo.com https://geo.api.gouv.fr https://de1.api.radio-browser.info https://fr1.api.radio-browser.info https://at1.api.radio-browser.info">
 <meta name="referrer" content="no-referrer"><meta http-equiv="x-dns-prefetch-control" content="off">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>NEXO Méridien · Égaliseur</title><meta name="theme-color" content="#0d1117"><link rel="icon" sizes="any" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9IiMxMDI0NDIiLz48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iMjEiIGhlaWdodD0iMjEiIHJ4PSI2IiBmaWxsPSIjNTJlZmQxIi8+PHJlY3QgeD0iOCIgeT0iMzUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjYiIGZpbGw9IiM2NGFjZmYiLz48cmVjdCB4PSIzNSIgeT0iMzUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjYiIGZpbGw9IiNhZDlhZmEiLz48cGF0aCBkPSJNNDUgNFE0OCAxNiA2MCAxOVE0OCAyMiA0NSAzNFE0MiAyMiAzMCAxOVE0MiAxNiA0NSA0IiBmaWxsPSIjZmZmIi8+PC9zdmc+">
 <!--Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)
@@ -262,6 +262,7 @@ button,input,textarea,select,dialog{font:inherit;color:inherit;border:1px solid 
 button,select,summary{cursor:pointer}
 button{justify-content:center;font-weight:550;transition:.18s}
 button:hover,a:hover{border-color:var(--accent);color:var(--accent)}
+#actions button.on:hover{color:var(--bg)}
 .on,.primary,.primary:hover{background:var(--accent);color:var(--bg);border-color:transparent}
 section{position:relative;isolation:isolate;overflow:hidden;border-radius:calc(var(--radius,16px) * 1.25);color:white;justify-content:space-between}
 #waves{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
@@ -3414,12 +3415,12 @@ body #ambient[data-finish]{
  /* Match the screen-space travel of the quarter-resolution background scaled by 4. */
  --gem-travel:4;
  inset:0;width:100vw;height:100vh;transform:none;translate:none!important;
- background:none;filter:none;mask-image:none;opacity:min(.85,calc(var(--strength)*1.9))
+ background:none;filter:blur(var(--fog,0px));mask-image:none;opacity:min(.85,calc(var(--strength)*1.9))
 }
 body.light #ambient[data-finish]{opacity:min(.68,calc(var(--strength)*1.55))}
 #ambient[data-finish] span.geo{
  display:block;translate:none!important;scale:1;will-change:auto;
- filter:blur(calc(var(--fog)*.012))
+ filter:none
 }
 #ambient[data-finish]{
  --blue:var(--wall0);--ice:var(--wall1);--auraAccent:var(--wall2)
@@ -3447,7 +3448,7 @@ body #ambient:is([data-finish=dither],[data-finish=halftone]){
  mask-image:var(--texture);mask-size:192px 192px;mask-repeat:repeat;mask-position:0 0
 }
 body #ambient:is([data-finish=dither],[data-finish=halftone]) span.geo{
- filter:none;opacity:.94;will-change:transform
+ opacity:.94;will-change:transform
 }
 #ambient[data-finish] .gem.ring{background:none;border:clamp(5px,1.3vh,20px) solid var(--tone)}
 #finishPicker{grid-column:1/-1;min-width:0;margin:6px 0 14px}
@@ -12346,7 +12347,7 @@ const motion41=(()=>{
  }
  function icon(svg,p=profile){
   if(!svg||!p?.icons)return
-  p={...p,time:Math.max(345,p.time*1.72)}
+  p={...p,time:Math.max(518,p.time*2.58)}
   const a=p.amp,spin=deg=>play(svg,[{rotate:'0deg'},{rotate:deg*a+'deg',offset:.65},{rotate:'0deg'}],p.time*1.35,p)
   if(svg.matches('.lucide-settings,.lucide-sun,.lucide-x'))return spin(46)
   if(svg.matches('.lucide-trash-2')&&svg.firstElementChild){play(svg.firstElementChild,[{translate:'0'},{translate:'0 -3px'},{translate:'0'}],p.time,p);return}
@@ -12356,7 +12357,7 @@ const motion41=(()=>{
    const paths=svg.querySelectorAll('path,polyline')
    paths.forEach((v,i)=>{
     const l=v.getTotalLength()
-    if(l)play(v,[{strokeDasharray:l+'px',strokeDashoffset:l+'px'},{strokeDasharray:l+'px',strokeDashoffset:'0px'}],p.time+i*12,p)
+    if(l)play(v,[{strokeDasharray:l+'px',strokeDashoffset:l+'px'},{strokeDasharray:l+'px',strokeDashoffset:'0px'}],p.time+i*18,p)
    })
    if(svg.matches('.lucide-star'))pop(svg,p)
    return
