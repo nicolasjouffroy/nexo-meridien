@@ -4,6 +4,8 @@
 
 ## Beta 25
 
+The community template grows from 1,139 to 1,264 entries covering Color Studio, shapes, the equalizer, windows, weather and About. The weather guide now describes adjustable time ranges. Older packs can still be imported.
+
 Under **Appearance → Shape motion**, choose **Animate only while the radio is playing** to freeze shapes when playback pauses, sound is muted or the station is unavailable. Switching tabs pauses animations and the VU meter while the radio keeps playing.
 
 The weather banner now shows the same Moon phase as the calendar, with a glow that varies with illumination and stars on clear nights.

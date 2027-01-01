@@ -6,7 +6,13 @@
 
 **5.0 Bêta 25** · build 25 · branche `main` · [application en ligne](https://nicolasjouffroy.github.io/nexo-meridien/)
 
-Le [commit applicatif 28596c3](https://github.com/nicolasjouffroy/nexo-meridien/commit/28596c337f23ec475fc38401e1b6a907e096c46b) ajoute le mode radio et la veille automatique.
+Le [commit applicatif 3d1f154](https://github.com/nicolasjouffroy/nexo-meridien/commit/3d1f1543b88166ed9a52f28ec2e08e952f6a2b5e) synchronise les langues et le modèle communautaire.
+
+### Vérification des traductions à chaque publication
+
+Exécuter `python3 languages/check.py` depuis la racine du dépôt. Le contrôle compare les cinq fichiers JSON avec les dictionnaires embarqués, vérifie le modèle français, les clés des composants, le catalogue, les packs communautaires et l’empreinte CSP. Il ne juge pas la qualité des traductions.
+
+Les 1 264 clés comprennent 125 libellés de composants. Utiliser `nxLang.group` ou `nxLang.tr` pour ces clés, puis échapper les textes insérés dans du HTML. Ajouter les clés à la fin pour préserver les anciens imports. Tester l’export du modèle, l’import d’un fichier à 1 139 entrées et celui du nouveau modèle avec une traduction personnalisée. Les entrées absentes des anciens packs reprennent le français.
 
 Pour vérifier si ce point de reprise est encore actuel, comparer [version.json](version.json) et le dernier commit qui touche `index.html`. Un commit de documentation peut être plus récent.
 
@@ -19,7 +25,7 @@ git diff HEAD -- index.html
 
 ### Animation des formes et veille automatique · Bêta 25
 
-- Pour les formes génératives, `wallMotion` accepte `on` (fond et bandeau), `background` (bandeau seul), `radio` (lecture audible) et `pause` (tout figer). Le défaut est `radio` si aucun choix n’est enregistré. Les libellés des cinq langues sont dans `wallMotionField`.
+- Pour les formes génératives, `wallMotion` accepte `on` (fond et bandeau), `background` (bandeau seul), `radio` (lecture audible) et `pause` (tout figer). Le défaut est `radio` si aucun choix n’est enregistré. Les clés `component_motion_*` sont utilisées par `wallMotionField`.
 - `selectedShapeMotion` lit le choix. `radioShapesActive` autorise aussi l’aperçu temporaire « Tester ». `scheduleRibbon` suspend la boucle sans régénérer les formes. Vérifier la pause, le chargement, les erreurs, le volume nul et la reprise.
 - Quand le navigateur masque la page, `syncVisibility` suspend les minuteries de l’horloge, des actualités et de la météo. `syncSkyVisibility` gère le ciel et `radioVizSync` les visualisations. La lecture audio reste indépendante.
 - Test de reprise sous Chromium avec un flux local et deux cycles de visibilité simulés. Vérifier que les quatre minuteries passent à zéro puis reviennent à quatre, que la lecture avance et que les mêmes éléments de forme sont conservés. Si la radio est arrêtée en arrière-plan, le mode radio doit rester immobile au retour.
