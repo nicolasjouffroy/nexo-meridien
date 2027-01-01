@@ -2132,16 +2132,30 @@ body.nothing .toolbar aside:not(.tracking) button.preview{
 }
 body.nothing .toolbar :is(select,#viewBtn,button[aria-haspopup]){color:var(--n-pri);background-color:var(--n-glass);border:1px solid var(--n-line2);border-radius:999px;box-shadow:none;font-family:var(--n-mono);font-size:12px;letter-spacing:.04em}
 body.nothing :is(#grid,#sampleTiles)[data-skin=nothing]:not(.minimal) :is(article,.spec):not(.destination,.draggingSlot){
- --finish:var(--n-glass);--depth:none;
+ --finish:radial-gradient(rgba(255,255,255,.065) 1px,transparent 1.2px) 0 0/12px 12px repeat,linear-gradient(var(--n-glass),var(--n-glass));--depth:none;
  border:1px solid var(--n-glass-brd);backdrop-filter:none;box-shadow:none;
  transition:translate .18s ease-in-out,scale .18s ease-in-out,background-color .18s ease-in-out,border-color .18s ease-in-out;
+}
+body.nothing.light :is(#grid,#sampleTiles)[data-skin=nothing]:not(.minimal) :is(article,.spec):not(.destination,.draggingSlot){
+ --finish:radial-gradient(rgba(0,0,0,.06) 1px,transparent 1.2px) 0 0/12px 12px repeat,linear-gradient(var(--n-glass),var(--n-glass));
 }
 body.nothing #grid[data-skin=nothing].bento article.feature{
  --feature-layer:none;border-color:var(--n-line2);
 }
 body.nothing :is(#grid,#sampleTiles)[data-skin=nothing]:not(.minimal) :is(article,.spec):not(.destination,.draggingSlot):is(:hover,:focus-within,.lit,.tilted){
- --finish:var(--n-glass-hover);--depth:none;
+ --finish:radial-gradient(rgba(255,255,255,.11) 1px,transparent 1.2px) 0 0/12px 12px repeat,linear-gradient(var(--n-glass-hover),var(--n-glass-hover));--depth:none;
  border-color:var(--n-line2);box-shadow:none!important;
+}
+body.nothing.light :is(#grid,#sampleTiles)[data-skin=nothing]:not(.minimal) :is(article,.spec):not(.destination,.draggingSlot):is(:hover,:focus-within,.lit,.tilted){
+ --finish:radial-gradient(rgba(0,0,0,.10) 1px,transparent 1.2px) 0 0/12px 12px repeat,linear-gradient(var(--n-glass-hover),var(--n-glass-hover));
+}
+body.nothing #grid[data-skin=nothing]:not(.minimal) article a::after{
+ content:"";position:absolute;left:12px;bottom:8px;width:4px;height:4px;border-radius:50%;
+ background:var(--n-line2);opacity:.45;pointer-events:none;
+ transition:background-color .18s ease-in-out,opacity .18s ease-in-out,transform .18s ease-in-out;
+}
+body.nothing #grid[data-skin=nothing]:not(.minimal) article:is(:hover,:focus-within,.lit,.tilted) a::after{
+ background:#d71921;opacity:1;transform:scale(1.25);
 }
 body.nothing #grid article a{font-family:var(--ui);font-weight:600;letter-spacing:-.01em;color:var(--n-disp-c)}
 body.nothing #grid article a small{font-family:var(--n-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--n-sec)}
