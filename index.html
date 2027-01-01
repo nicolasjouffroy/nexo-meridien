@@ -1,5 +1,5 @@
 <!doctype html><html lang="fr"><meta charset=utf-8>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-GHU56QN8Ax+dCJC80z3lWvbPiBgeitlZjNfA5H5nSLM='; script-src-attr 'none'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src https: http:; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/version.json https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/languages/ https://www.franceinfo.fr https://www.economie.gouv.fr https://api.met.no https://api.open-meteo.com https://geocoding-api.open-meteo.com https://geo.api.gouv.fr https://de1.api.radio-browser.info https://fr1.api.radio-browser.info https://at1.api.radio-browser.info">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-J8aRBZo+2NoK+Z7vOeoCIO4ScDUOdRqdJBdzAzSlels='; script-src-attr 'none'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src https: http:; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/version.json https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/languages/ https://www.franceinfo.fr https://www.economie.gouv.fr https://api.met.no https://api.open-meteo.com https://geocoding-api.open-meteo.com https://geo.api.gouv.fr https://de1.api.radio-browser.info https://fr1.api.radio-browser.info https://at1.api.radio-browser.info">
 <meta name="referrer" content="no-referrer"><meta http-equiv="x-dns-prefetch-control" content="off">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>NEXO Méridien · Égaliseur</title><meta name="theme-color" content="#0d1117"><link rel="icon" sizes="any" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9IiMxMDI0NDIiLz48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iMjEiIGhlaWdodD0iMjEiIHJ4PSI2IiBmaWxsPSIjNTJlZmQxIi8+PHJlY3QgeD0iOCIgeT0iMzUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjYiIGZpbGw9IiM2NGFjZmYiLz48cmVjdCB4PSIzNSIgeT0iMzUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjYiIGZpbGw9IiNhZDlhZmEiLz48cGF0aCBkPSJNNDUgNFE0OCAxNiA2MCAxOVE0OCAyMiA0NSAzNFE0MiAyMiAzMCAxOVE0MiAxNiA0NSA0IiBmaWxsPSIjZmZmIi8+PC9zdmc+">
 <!--Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)
@@ -5037,6 +5037,7 @@ function prefsWindow(kind='prefs',pane=dlg){
  let chip
  if(detached){
   const minimize=tool(words[2],'M4 17H20')
+  minimize.classList.add('paneMin')
   let shelf=$('#paneShelf')
   if(!shelf){shelf=document.createElement('div');shelf.id='paneShelf';document.body.append(shelf)}
   chip=add(shelf,'button','paneChip')
@@ -5047,8 +5048,11 @@ function prefsWindow(kind='prefs',pane=dlg){
   minimize.onclick=()=>{host.classList.add('folded');chip.hidden=false;chip.focus()}
   on(host,'pointerdown',raise);on(host,'focusin',raise)
   on(host,'keydown',e=>{if(e.key==='Escape'){e.preventDefault();cross.click()}e.stopPropagation()})
+ }else if(kind==='prefs'){
+  const minimize=tool(words[2],'M4 17H20')
+  minimize.onclick=()=>{swapPane(kind);floating.get(kind)?.querySelector('.paneMin')?.click()}
  }
- if(['book','agenda','radioPanel'].includes(kind)){
+ if(['book','agenda','radioPanel','prefs'].includes(kind)){
   const pin=tool(words[+detached],'M8 3H16L15 10L19 14V15H5V14L9 10ZM12 15V22')
   pin.classList.add('panePin');pin.setAttribute('aria-pressed',String(detached))
   pin.onclick=()=>swapPane(kind)
