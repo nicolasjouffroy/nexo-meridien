@@ -1,5 +1,5 @@
 <!doctype html><html lang="fr"><meta charset=utf-8>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-jZ9IZjLmQJSrf4RKj/CjIIKKtx2xtHfJ61tMjfC4eSU='; script-src-attr 'none'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src https: http:; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/version.json https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/languages/ https://www.franceinfo.fr https://www.economie.gouv.fr https://api.met.no https://api.open-meteo.com https://geocoding-api.open-meteo.com https://geo.api.gouv.fr https://de1.api.radio-browser.info https://fr1.api.radio-browser.info https://at1.api.radio-browser.info">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-i6BM2F02yd4Gqbk513jc/ulMMJPdl4/bVv64J1Y6d4o='; script-src-attr 'none'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src https: http:; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/version.json https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/languages/ https://www.franceinfo.fr https://www.economie.gouv.fr https://api.met.no https://api.open-meteo.com https://geocoding-api.open-meteo.com https://geo.api.gouv.fr https://de1.api.radio-browser.info https://fr1.api.radio-browser.info https://at1.api.radio-browser.info">
 <meta name="referrer" content="no-referrer"><meta http-equiv="x-dns-prefetch-control" content="off">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>NEXO Méridien · Égaliseur</title><meta name="theme-color" content="#0d1117"><link rel="icon" sizes="any" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9IiMxMDI0NDIiLz48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iMjEiIGhlaWdodD0iMjEiIHJ4PSI2IiBmaWxsPSIjNTJlZmQxIi8+PHJlY3QgeD0iOCIgeT0iMzUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjYiIGZpbGw9IiM2NGFjZmYiLz48cmVjdCB4PSIzNSIgeT0iMzUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjYiIGZpbGw9IiNhZDlhZmEiLz48cGF0aCBkPSJNNDUgNFE0OCAxNiA2MCAxOVE0OCAyMiA0NSAzNFE0MiAyMiAzMCAxOVE0MiAxNiA0NSA0IiBmaWxsPSIjZmZmIi8+PC9zdmc+">
 <!--Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)
@@ -2161,7 +2161,8 @@ body.nothing #grid[data-skin=nothing]:not(.minimal) article:is(:hover,:focus-wit
 body.nothing #grid[data-skin=nothing]:not(.minimal) article{position:relative}
 body.nothing #grid[data-skin=nothing]:not(.minimal) article>a{position:relative;z-index:1}
 body.nothing #grid[data-skin=nothing]:not(.minimal) article canvas.nxDots{position:absolute;inset:0;width:100%;height:100%;border-radius:inherit;pointer-events:none;z-index:0}
-body.nothing #grid[data-skin=nothing]:not(.minimal) article.dotLive{--finish:linear-gradient(var(--n-glass-hover),var(--n-glass-hover))!important}
+body.nothing #grid[data-skin=nothing]:not(.minimal) article.dotLive{--finish:linear-gradient(var(--n-glass),var(--n-glass))!important}
+body.nothing #grid[data-skin=nothing]:not(.minimal) article.dotLive:is(:hover,:focus-within,.lit,.tilted){--finish:linear-gradient(var(--n-glass-hover),var(--n-glass-hover))!important}
 body.nothing #grid article a{font-family:var(--ui);font-weight:600;letter-spacing:-.01em;color:var(--n-disp-c)}
 body.nothing #grid article a small{font-family:var(--n-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--n-sec)}
 body.nothing #grid[data-skin=nothing] article i{border-radius:10px;background:var(--n-raised);border:1px solid var(--n-glass-brd);box-shadow:none;color:var(--n-pri);transition:color .18s ease-in-out,border-color .18s ease-in-out,background-color .18s ease-in-out}
@@ -7077,9 +7078,10 @@ function mountRay(host,selector){
 function hoverStyle(){
  return ['beam','classic','satin','magnetic','signature'].includes(S.hoverStyle)?S.hoverStyle:'signature'
 }
-// Nothing · grille de points répulsive au survol (un seul canvas éphémère par vignette active, zéro coût au repos)
+// Nothing · champ magnétique partagé de points répulsifs entre vignettes voisines (O(1), zéro coût au repos)
 (()=>{
- const live=new Map()
+ const live=new Map(),R=68,PUSH=12
+ const probes=[[0,0],[-56,0],[56,0],[0,-56],[0,56],[-44,-44],[44,-44],[-44,44],[44,44]]
  function mountDots(card){
   if(live.has(card))return live.get(card)
   const r=card.getBoundingClientRect(),w=Math.round(r.width),h=Math.round(r.height)
@@ -7093,21 +7095,21 @@ function hoverStyle(){
   const step=12,pts=[]
   for(let y=6;y<h;y+=step)for(let x=6;x<w;x+=step)pts.push([x,y,0,0])
   card.prepend(c);card.classList.add('dotLive')
-  const st={c,ctx,w,h,pts,mx:-999,my:-999,inside:true,raf:0,last:0}
+  const st={c,ctx,w,h,pts,mx:-999,my:-999,active:true,raf:0,last:0}
   live.set(card,st)
   function tick(now){
    if(!card.isConnected||!document.body.classList.contains('nothing')||document.hidden){drop();return}
    const dt=st.last?Math.min(50,Math.max(4,now-st.last)):16
    st.last=now
    const pushK=1-Math.exp(-dt/50),backK=1-Math.exp(-dt/95)
-   const light=document.body.classList.contains('light'),R=54,PUSH=11
-   const br=light?0:255,rr=light?215:255,rg=light?25:68,rb=light?33:56,ba=light?.13:.14
+   const light=document.body.classList.contains('light')
+   const br=light?0:255,rr=light?215:255,rg=light?25:68,rb=light?33:56,ba=light?.11:.12
    ctx.clearRect(0,0,w,h)
    let moving=false
    for(let i=0;i<pts.length;i++){
     const p=pts[i],x0=p[0],y0=p[1]
     let tx=0,ty=0
-    if(st.inside){
+    if(st.active){
      const vx=x0-st.mx,vy=y0-st.my,d=Math.hypot(vx,vy)
      if(d<R&&d>.1){const f=(1-d/R)*(1-d/R);tx=(vx/d)*f*PUSH;ty=(vy/d)*f*PUSH}
     }
@@ -7115,13 +7117,13 @@ function hoverStyle(){
     p[2]+=(tx-p[2])*k;p[3]+=(ty-p[3])*k
     const mag=Math.hypot(p[2],p[3])
     if(mag>.08)moving=true
-    const t=Math.min(1,mag/(PUSH*.7))
+    const t=Math.min(1,mag/(PUSH*.68))
     const cr=Math.round(br+(rr-br)*t),cg=Math.round(br+(rg-br)*t),cb=Math.round(br+(rb-br)*t)
-    const a=ba+t*(.78-ba),rad=1+t*.65
+    const a=ba+t*(.8-ba),rad=1+t*.68
     ctx.fillStyle=`rgba(${cr},${cg},${cb},${a.toFixed(3)})`
     ctx.beginPath();ctx.arc(x0+p[2],y0+p[3],rad,0,6.2832);ctx.fill()
    }
-   if(st.inside||moving)st.raf=requestAnimationFrame(tick)
+   if(st.active||moving)st.raf=requestAnimationFrame(tick)
    else drop()
   }
   function drop(){
@@ -7135,17 +7137,29 @@ function hoverStyle(){
  }
  grid.addEventListener('pointermove',e=>{
   if(!activeOk(e))return
-  const card=e.target.closest('article')
-  if(!card||card.classList.contains('destination')||card.classList.contains('draggingSlot'))return
-  const st=mountDots(card);if(!st)return
-  const r=card.getBoundingClientRect()
-  st.inside=true;st.mx=e.clientX-r.left;st.my=e.clientY-r.top
+  const cx=e.clientX,cy=e.clientY,seen=new Set()
+  for(let i=0;i<probes.length;i++){
+   const el=document.elementFromPoint(cx+probes[i][0],cy+probes[i][1])
+   const card=el&&el.closest('#grid article')
+   if(!card||seen.has(card)||card.classList.contains('destination')||card.classList.contains('draggingSlot'))continue
+   seen.add(card)
+   const r=card.getBoundingClientRect()
+   const mx=cx-r.left,my=cy-r.top
+   if(mx>=-R&&mx<=r.width+R&&my>=-R&&my<=r.height+R){
+    const st=mountDots(card)
+    if(st){st.active=true;st.mx=mx;st.my=my}
+   }
+  }
+  for(const [card,st] of live){
+   if(seen.has(card))continue
+   const r=card.getBoundingClientRect(),mx=cx-r.left,my=cy-r.top
+   if(mx>=-R&&mx<=r.width+R&&my>=-R&&my<=r.height+R){st.active=true;st.mx=mx;st.my=my}
+   else st.active=false
+  }
  })
- grid.addEventListener('pointerout',e=>{
-  const card=e.target.closest('article')
-  if(!card||card.contains(e.relatedTarget))return
-  const st=live.get(card);if(st)st.inside=false
- })
+ const release=()=>{for(const st of live.values())st.active=false}
+ grid.addEventListener('pointerleave',release)
+ window.addEventListener('blur',release)
 })()
 function surfaceMotion(host,selector){
  const unmount=mountRay(host,selector)
