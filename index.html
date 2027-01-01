@@ -1,5 +1,5 @@
 <!doctype html><html lang="fr"><meta charset=utf-8>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-IStJmisuim2qMrX3LYRWxXICzPZX8MZefcr3MJO+egg='; script-src-attr 'none'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src https: http:; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/version.json https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/languages/ https://www.franceinfo.fr https://www.economie.gouv.fr https://api.met.no https://api.open-meteo.com https://geocoding-api.open-meteo.com https://geo.api.gouv.fr https://de1.api.radio-browser.info https://fr1.api.radio-browser.info https://at1.api.radio-browser.info">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-f/qoYHM5wtRaBfbgITbZngWCXC52BNWZcasvEkdWJlQ='; script-src-attr 'none'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src https: http:; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/version.json https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/languages/ https://www.franceinfo.fr https://www.economie.gouv.fr https://api.met.no https://api.open-meteo.com https://geocoding-api.open-meteo.com https://geo.api.gouv.fr https://de1.api.radio-browser.info https://fr1.api.radio-browser.info https://at1.api.radio-browser.info">
 <meta name="referrer" content="no-referrer"><meta http-equiv="x-dns-prefetch-control" content="off">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>NEXO Méridien · Égaliseur</title><meta name="theme-color" content="#0d1117"><link rel="icon" sizes="any" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9IiMxMDI0NDIiLz48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iMjEiIGhlaWdodD0iMjEiIHJ4PSI2IiBmaWxsPSIjNTJlZmQxIi8+PHJlY3QgeD0iOCIgeT0iMzUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjYiIGZpbGw9IiM2NGFjZmYiLz48cmVjdCB4PSIzNSIgeT0iMzUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjYiIGZpbGw9IiNhZDlhZmEiLz48cGF0aCBkPSJNNDUgNFE0OCAxNiA2MCAxOVE0OCAyMiA0NSAzNFE0MiAyMiAzMCAxOVE0MiAxNiA0NSA0IiBmaWxsPSIjZmZmIi8+PC9zdmc+">
 <!--Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)
@@ -10022,8 +10022,9 @@ function breakAt(t){if(S.zone==='off')return;
  const k=ymd(t)
  return schoolBreaks[['A','B','C'].includes(S.zone)?S.zone:'A'].find(([a,b])=>k>=a&&k<b)
 }
+function moonForDay(t){return SunCalc.getMoonIllumination(new Date(t+11*3600000))}
 function astro(t,items){
- const c=weatherPlace(),moon=SunCalc.getMoonIllumination(new Date(t+11*3600000))
+ const c=weatherPlace(),moon=moonForDay(t)
  const nearest=Math.round(moon.phase*4)
  const phaseIndex=Math.abs(moon.phase*4-nearest)<.068?(nearest*2)%8:Math.floor(moon.phase*4)*2+1
  const phase=nxLang.text([nxLang.text('Nouvelle lune'),nxLang.text('Premier croissant'),nxLang.text('Premier quartier'),nxLang.text('Lune gibbeuse croissante'),nxLang.text('Pleine lune'),nxLang.text('Lune gibbeuse décroissante'),nxLang.text('Dernier quartier'),nxLang.text('Dernier croissant')][phaseIndex])
@@ -11177,7 +11178,7 @@ function skyLayer(canvas,zone){
   if(next){
    next.immersive=zone!=='back'&&(!!k||power==='full'||['cloud','sun','night','breaks','fog','storm'].includes(next.kind))
    next.opacity=power==='full'||demo||k?1:next.kind==='rain'?.53:.76
-   if(next.immersive)next.moon=SunCalc.getMoonIllumination(new Date())
+   next.moon=moonForDay(Date.parse(wxDay(Date.now())))
   }
   if(zone==='banner')canvas.parentElement.classList.toggle('weatherScene',!!next?.immersive)
   if(current?.kind!==next?.kind||current?.frost!==next?.frost||current?.immersive!==next?.immersive||current?.day===0&&next?.day===1){
@@ -11228,22 +11229,11 @@ function skyLayer(canvas,zone){
     bg.addColorStop(0,colors[0]);bg.addColorStop(1,colors[1])
     ctx.globalAlpha=weight*.98;ctx.fillStyle=bg;ctx.fillRect(0,0,w,h)
     const cx=w*(w<650?.78:.274),cy=h*.29,radius=Math.min(23,h*.125)
-    if(k==='night'||k==='sun'||k==='breaks'&&!night){
-     const moon=k==='night'
-     glow(cx/w,cy/h,Math.min(.38,190/w),1,moon?'#b8d7ff':'#ffd374',.85)
+    if(!night&&(k==='sun'||k==='breaks')){
+     glow(cx/w,cy/h,Math.min(.38,190/w),1,'#ffd374',.85)
      ctx.save();ctx.translate(cx,cy);ctx.globalAlpha=alpha
-     ctx.fillStyle=moon?'#263958':'#fff7cd'
+     ctx.fillStyle='#fff7cd'
      ctx.beginPath();ctx.arc(0,0,radius,0,Math.PI*2);ctx.fill()
-     if(moon){
-      const m=s.moon,side=m.phase<.5?1:-1
-      ctx.scale(side,1);ctx.fillStyle='#fffae5';ctx.beginPath()
-      ctx.arc(0,0,radius,-Math.PI/2,Math.PI/2)
-      for(let j=0;j<=60;j++){
-       const a=Math.PI*j/60
-       ctx.lineTo((1-2*m.fraction)*radius*Math.sin(a),radius*Math.cos(a))
-      }
-      ctx.fill()
-     }
      ctx.restore()
     }
     if(cloudy){
@@ -11285,10 +11275,32 @@ function skyLayer(canvas,zone){
     ctx.lineWidth=1.5
     if(k==='sun'||k==='breaks'||k==='night'||k==='cloud'&&darkSky){
      const radius=Math.min(23,h*.125),moon=darkSky
-     ctx.translate(x,y)
-     ctx.globalAlpha=weight*(k==='cloud'?.48:.76)
-     ctx.beginPath();ctx.arc(0,0,radius,0,Math.PI*2);ctx.stroke()
-     if(!moon){
+     if(moon){
+      const {fraction,phase}=s.moon
+      if(k==='night'){
+       ctx.fillStyle='#f2f7ff'
+       for(let i=1;i<=16;i++){
+        const sx=x+radius*((i*47%101)/10-5),sy=y+radius*((i*31%97)/33-1.45)
+        if((sx-x)**2+(sy-y)**2<radius*radius*1.9)continue
+        ctx.globalAlpha=weight*(.36+i%4*.13)
+        ctx.beginPath();ctx.arc(sx,sy,.65+i%3*.27,0,2*Math.PI);ctx.fill()
+       }
+       glow(x/w,y/h,3*radius/w,3*radius/h,'#b8d7ff',.58*fraction)
+      }
+      ctx.translate(x,y);ctx.scale(phase<.5?1:-1,1)
+      ctx.globalAlpha=weight*(k==='cloud'?.48:.98)
+      ctx.fillStyle='#24344c'
+      ctx.beginPath();ctx.arc(0,0,radius,0,2*Math.PI);ctx.fill()
+      // The signed width of the terminator sets the illuminated area.
+      const bend=1-2*fraction
+      ctx.fillStyle='#fff8e0';ctx.beginPath()
+      ctx.arc(0,0,radius,-Math.PI/2,Math.PI/2)
+      ctx.ellipse(0,0,Math.abs(bend)*radius,radius,0,Math.PI/2,-Math.PI/2,bend>0)
+      ctx.fill()
+     }else{
+      ctx.translate(x,y)
+      ctx.globalAlpha=weight*.76
+      ctx.beginPath();ctx.arc(0,0,radius,0,Math.PI*2);ctx.stroke()
       ctx.rotate(time*.034)
       for(let j=0;j<16;j++){
        ctx.rotate(Math.PI/8)
