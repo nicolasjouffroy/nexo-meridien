@@ -22,6 +22,8 @@ A personal start page in one HTML file. Open it in your browser, drag in a link 
 ## What’s new
 ### Beta 25
 
+Under **Appearance → Shape motion**, choose **Animate only while the radio is playing** to freeze shapes when playback pauses, sound is muted or the station is unavailable. Switching tabs pauses animations and the VU meter while the radio keeps playing.
+
 - **Color studio** — Build a three-color gradient in Manual, choose a harmony or try Inspiration. Lock a color to keep its exact hex value while generating new palettes.
 - **Background and banner** — Try Plasma, Orbital or Silk with Glass, Grain, Dither, Halftone and Gradient effects. Set the speed or pause motion.
 - **Radio** — The visual equalizer maps six frequency bands to motion. Adjust sensitivity, attack and release without changing the audio.

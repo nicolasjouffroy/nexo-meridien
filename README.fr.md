@@ -21,6 +21,8 @@ Français · English · Español · Deutsch · Português do Brasil
 ## Nouveautés de la version 5.0
 ### Bêta 25
 
+Dans **Apparence → Animation des formes**, choisis **Animation uniquement avec la radio** pour figer les formes en pause, en sourdine ou si la station est indisponible. Quand tu changes d’onglet, NEXO suspend les animations et le VU-mètre. La radio continue de jouer.
+
 - **Studio couleur** — Compose un dégradé à trois couleurs en mode Manuel, choisis une harmonie ou explore Inspiration. Verrouille une couleur pour conserver son code exact en générant d’autres palettes.
 - **Fonds et bandeau** — Essaie Plasma, Orbital ou Soie avec les effets Verre, Grain, Tramage, Demi-teinte et Dégradé. Ajuste la vitesse ou mets le mouvement en pause.
 - **Radio** — L’égaliseur visuel répartit les réactions sur six bandes, des graves aux aigus. Règle la sensibilité, l’attaque et le relâchement sans modifier le son.

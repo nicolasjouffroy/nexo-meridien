@@ -4,6 +4,8 @@
 
 ## Bêta 25
 
+Dans **Apparence → Animation des formes**, choisis **Animation uniquement avec la radio** pour figer les formes en pause, en sourdine ou si la station est indisponible. Quand tu changes d’onglet, NEXO suspend les animations et le VU-mètre. La radio continue de jouer.
+
 Le bandeau météo affiche la même phase lunaire que l’agenda, avec un halo variable et des étoiles par nuit claire.
 
 

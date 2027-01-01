@@ -6,7 +6,7 @@
 
 **5.0 Bêta 25** · build 25 · branche `main` · [application en ligne](https://nicolasjouffroy.github.io/nexo-meridien/)
 
-Le dernier commit applicatif vérifié est [e414870](https://github.com/nicolasjouffroy/nexo-meridien/commit/e4148704bc4563954a0281e5ab0bd375af36d2f4). Il synchronise la Lune du bandeau météo avec l’agenda.
+Le [commit applicatif 28596c3](https://github.com/nicolasjouffroy/nexo-meridien/commit/28596c337f23ec475fc38401e1b6a907e096c46b) ajoute le mode radio et la veille automatique.
 
 Pour vérifier si ce point de reprise est encore actuel, comparer [version.json](version.json) et le dernier commit qui touche `index.html`. Un commit de documentation peut être plus récent.
 
@@ -16,6 +16,13 @@ git log -1 --oneline origin/main -- index.html
 git status --short
 git diff HEAD -- index.html
 ```
+
+### Animation des formes et veille automatique · Bêta 25
+
+- Pour les formes génératives, `wallMotion` accepte `on` (fond et bandeau), `background` (bandeau seul), `radio` (lecture audible) et `pause` (tout figer). Le défaut est `radio` si aucun choix n’est enregistré. Les libellés des cinq langues sont dans `wallMotionField`.
+- `selectedShapeMotion` lit le choix. `radioShapesActive` autorise aussi l’aperçu temporaire « Tester ». `scheduleRibbon` suspend la boucle sans régénérer les formes. Vérifier la pause, le chargement, les erreurs, le volume nul et la reprise.
+- Quand le navigateur masque la page, `syncVisibility` suspend les minuteries de l’horloge, des actualités et de la météo. `syncSkyVisibility` gère le ciel et `radioVizSync` les visualisations. La lecture audio reste indépendante.
+- Test de reprise sous Chromium avec un flux local et deux cycles de visibilité simulés. Vérifier que les quatre minuteries passent à zéro puis reviennent à quatre, que la lecture avance et que les mêmes éléments de forme sont conservés. Si la radio est arrêtée en arrière-plan, le mode radio doit rester immobile au retour.
 
 ### Lune du bandeau météo · Bêta 25
 
@@ -114,7 +121,7 @@ Page de démarrage / poste de travail personnel **hors-ligne d'abord (offline-fi
    - Ciel animé 2 canvas (`skyLayer`, `refreshSky`)
    - Radio mondiale & VU-mètre (`radioCfg`, `radioEnsureAnalyser`, `radioVizSync`, `renderRadioBackdrop`, `syncRadioBackdropPos`, `renderRadioDock`, `offerRadioReturn`, `radioPlay`, `openRadio`, `renderRadioPanel`)
    - Micro-animations (`rollValue`, `changeLight`, `installTips`, `const motion41=(()=>{`)
-   - **Boot principal** : `initState();draw();initCategoryLine();backupReady=true;trackBackup();refreshSky();syncVisibility();setInterval(tick,1000);offerRadioReturn()`
+   - **Boot principal** : `initState();draw();initCategoryLine();backupReady=true;trackBackup();syncSkyVisibility();syncVisibility();offerRadioReturn()`
    - Palette de commandes & Mode Zen (`cmdToast`, `zenEnter`, `zenExit`, `CMD_UNITS`, `cmdEvalMath`, `cmdBuildCatalog`, `cmdBuildItems`, `cmdRender`, `cmdRefresh`, `cmdHandleKey`)
    - IIFE de menus `<select>` personnalisés `#nxList` (ancre `list=document.createElement('div');list.id='nxList'`)
 
@@ -252,7 +259,7 @@ Ces lignes uniques ou blocs massifs ne contiennent **aucune logique métier** et
   "motionIcons": true, "motionPanels": true, "motionNav": true, "jobPulse": true,
   "ambient": true, "followMouse": true, "ribbon": true, "forceRibbon": false, "focus": false,
   "seconds": true, "taskTab": true, "showStrip": true, "weather": true, "zone": "A",
-  "fog": 60, "techFog": 0, "strength": 23, "styleGlow": "generated", "wallMotion": "on",
+  "fog": 60, "techFog": 0, "strength": 23, "styleGlow": "generated", "wallMotion": "radio",
   "wallPalette": "theme", "wallStops": ["#...", "#...", "#..."], "wallPulse": true,
   "wallSpeed": 100, "wavePower": 65, "finish": "none", "geometry": "random", "varyArt": true,
   "shapeSeed": 0, "layoutStyle": 0, "wallFavorites": [], "studio": { "mode": 0, "rule": 0, "tone": 0, "hue": 0, "locks": 0 },
@@ -300,7 +307,7 @@ Ces lignes uniques ou blocs massifs ne contiennent **aucune logique métier** et
   - `Alt + E` : bascule le mode édition (`edit`) ; `Alt + A` : ouvre `appForm(-1)`.
   - `←` / `→` / `Début` / `Fin` / `Entrée` sur `#trend` (au survol ou au focus) : parcourt heure par heure la courbe météo 96 h (`showTrend` / `openHour`).
   - `←` / `→` / `↑` / `↓` dans `#q` (avec recherche active hors palette) : sélectionne une vignette résultat (`selectResult`) puis `Entrée` l'ouvre.
-- **Listeners globaux critiques** : `pagehide` & `visibilitychange` (`flushNote`, `syncMode`, `syncRibbon`, `refreshSky`, `radioVizSync`, `mx-away`), `online` (re-tente météo), `fullscreenchange` (`zenSyncFs`), `dragenter`/`dragover`/`dragleave`/`drop` (dépôt URL externe), `pointermove` (halo ambiant, suivi souris Atlas/Tech, réapparition `#zenHint`, `surfaceMotion` sur `#grid`).
+- **Listeners globaux critiques** : `pagehide` & `visibilitychange` (`flushNote`, `syncVisibility`, `scheduleRibbon`, `syncSkyVisibility`, `radioVizSync`, `mx-away`), `online` (re-tente météo), `fullscreenchange` (`zenSyncFs`), `dragenter`/`dragover`/`dragleave`/`drop` (dépôt URL externe), `pointermove` (halo ambiant, suivi souris Atlas/Tech, réapparition `#zenHint`, `surfaceMotion` sur `#grid`).
 
 ---
 

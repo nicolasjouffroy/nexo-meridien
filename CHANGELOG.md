@@ -4,6 +4,8 @@
 
 ## Beta 25
 
+Under **Appearance → Shape motion**, choose **Animate only while the radio is playing** to freeze shapes when playback pauses, sound is muted or the station is unavailable. Switching tabs pauses animations and the VU meter while the radio keeps playing.
+
 The weather banner now shows the same Moon phase as the calendar, with a glow that varies with illumination and stars on clear nights.
 
 
