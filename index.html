@@ -2833,6 +2833,10 @@ body.nothing #radioBackdrop .rbTitle{font-family:var(--n-disp);font-weight:500;l
 .light #radioBackdrop .rbTitle{--rb-c:color-mix(in srgb,var(--accent) 12%,transparent);--rb-hi:color-mix(in srgb,var(--accent) 44%,transparent)}
 body.atmospheric #radioBackdrop .rbTitle{--rb-c:rgba(218,226,253,.13);--rb-hi:rgba(255,255,255,.32)}
 body.atmospheric.light #radioBackdrop .rbTitle{--rb-c:rgba(30,58,138,.11);--rb-hi:rgba(59,130,246,.42)}
+body.nothing #radioBackdrop .rbTitle{--rb-c:rgba(255,255,255,.24);--rb-hi:rgba(255,255,255,.82);color:rgba(255,255,255,.24);-webkit-text-stroke:0}
+body.nothing.light #radioBackdrop .rbTitle{--rb-c:rgba(0,0,0,.18);--rb-hi:rgba(215,25,33,.65);color:rgba(0,0,0,.18);-webkit-text-stroke:0}
+body.nothing #radioBackdrop.live[data-anim=rhythm] .rbTitle{color:rgba(255,255,255,.28)}
+body.nothing.light #radioBackdrop.live[data-anim=rhythm] .rbTitle{color:rgba(0,0,0,.22)}
 #radioBackdrop.enter .rbTitle{animation:rbEnter .48s cubic-bezier(.22,.85,.28,1) both}
 #radioBackdrop.enter .rbSub{animation:rbEnter .56s cubic-bezier(.22,.85,.28,1) .06s both}
 #radioBackdrop.live[data-anim=sheen] .rbTitle{
