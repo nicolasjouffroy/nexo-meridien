@@ -1,5 +1,5 @@
 <!doctype html><html lang="fr"><meta charset=utf-8>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-gIWx+Mkx82SWOARihHHYrbPs5duIPLqEz4DG9QaZkX4='; script-src-attr 'none'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src https: http:; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/version.json https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/languages/ https://www.franceinfo.fr https://www.economie.gouv.fr https://api.met.no https://api.open-meteo.com https://geocoding-api.open-meteo.com https://geo.api.gouv.fr https://de1.api.radio-browser.info https://fr1.api.radio-browser.info https://at1.api.radio-browser.info">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-X77WuAqgenxGc3anTaQGsuryWJgKFwILpgR4RlSvPPs='; script-src-attr 'none'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src https: http:; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/version.json https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/languages/ https://www.franceinfo.fr https://www.economie.gouv.fr https://api.met.no https://api.open-meteo.com https://geocoding-api.open-meteo.com https://geo.api.gouv.fr https://de1.api.radio-browser.info https://fr1.api.radio-browser.info https://at1.api.radio-browser.info">
 <meta name="referrer" content="no-referrer"><meta http-equiv="x-dns-prefetch-control" content="off">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>NEXO Méridien · Égaliseur</title><meta name="theme-color" content="#0d1117"><link rel="icon" sizes="any" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9IiMxMDI0NDIiLz48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iMjEiIGhlaWdodD0iMjEiIHJ4PSI2IiBmaWxsPSIjNTJlZmQxIi8+PHJlY3QgeD0iOCIgeT0iMzUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjYiIGZpbGw9IiM2NGFjZmYiLz48cmVjdCB4PSIzNSIgeT0iMzUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjYiIGZpbGw9IiNhZDlhZmEiLz48cGF0aCBkPSJNNDUgNFE0OCAxNiA2MCAxOVE0OCAyMiA0NSAzNFE0MiAyMiAzMCAxOVE0MiAxNiA0NSA0IiBmaWxsPSIjZmZmIi8+PC9zdmc+">
 <!--Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)
@@ -7081,7 +7081,7 @@ function hoverStyle(){
 // Nothing · champ magnétique partagé de points répulsifs entre vignettes voisines (sensible à la vitesse, O(1), zéro coût au repos)
 (()=>{
  const live=new Map(),R=68,PUSH=12
- const probes=[[0,0],[-56,0],[56,0],[0,-56],[0,56],[-44,-44],[44,-44],[-44,44],[44,44]]
+ const probes=[[0,0],[-76,0],[76,0],[0,-76],[0,76],[-58,-58],[58,-58],[-58,58],[58,58]]
  let lx=0,ly=0,lt=0,vel=0
  function mountDots(card){
   if(live.has(card))return live.get(card)
@@ -7102,9 +7102,9 @@ function hoverStyle(){
    if(!card.isConnected||!document.body.classList.contains('nothing')||document.hidden){drop();return}
    const dt=st.last?Math.min(50,Math.max(4,now-st.last)):16
    st.last=now
-   const spd=Math.min(1,vel*Math.exp(-Math.max(0,now-lt)/140))
-   const rEff=R*(1+spd*.55),pushEff=PUSH*(1+spd*1.15)
-   const pushK=1-Math.exp(-dt/46),backK=1-Math.exp(-dt/95)
+   const spd=Math.min(1,vel*Math.exp(-Math.max(0,now-lt)/220))
+   const rEff=R*(1+spd*.95),pushEff=PUSH*(1+spd*2.2)
+   const pushK=1-Math.exp(-dt/40),backK=1-Math.exp(-dt/115)
    const light=document.body.classList.contains('light')
    const br=light?0:255,rr=light?215:255,rg=light?25:68,rb=light?33:56,ba=light?.11:.12
    ctx.clearRect(0,0,w,h)
@@ -7122,7 +7122,7 @@ function hoverStyle(){
     if(mag>.08)moving=true
     const t=Math.min(1,mag/(PUSH*.72))
     const cr=Math.round(br+(rr-br)*t),cg=Math.round(br+(rg-br)*t),cb=Math.round(br+(rb-br)*t)
-    const a=ba+t*(.84-ba),rad=1+t*.72
+    const a=ba+t*(.88-ba),rad=1+t*.82
     ctx.fillStyle=`rgba(${cr},${cg},${cb},${a.toFixed(3)})`
     ctx.beginPath();ctx.arc(x0+p[2],y0+p[3],rad,0,6.2832);ctx.fill()
    }
@@ -7142,11 +7142,11 @@ function hoverStyle(){
   if(!activeOk(e))return
   const cx=e.clientX,cy=e.clientY,now=performance.now(),seen=new Set()
   if(lt){
-   const dt=Math.max(4,now-lt),raw=Math.min(1,Math.hypot(cx-lx,cy-ly)/(dt*2.4))
-   vel=raw>vel?vel+(raw-vel)*.45:vel+(raw-vel)*.18
+   const dt=Math.max(4,now-lt),raw=Math.min(1,Math.hypot(cx-lx,cy-ly)/(dt*1.35))
+   vel=raw>vel?vel+(raw-vel)*.55:vel+(raw-vel)*.16
   }
   lx=cx;ly=cy;lt=now
-  const reach=R*(1+vel*.55)
+  const reach=R*(1+vel*.95)
   for(let i=0;i<probes.length;i++){
    const el=document.elementFromPoint(cx+probes[i][0],cy+probes[i][1])
    const card=el&&el.closest('#grid article')
