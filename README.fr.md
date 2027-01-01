@@ -14,6 +14,8 @@ Français · English · Español · Deutsch · Português do Brasil
 
 [Essayer NEXO en une minute](#démarrer-en-une-minute) · [Explorer les réglages](#personnalisation)
 
+![Démo du thème Nothing · Dot Matrix (nuit et jour, points magnétiques, radio et VU-mètre)](captures/demo-nothing.gif)
+
 [![Visa · Infinite de jour avec la radio et les deux VU-mètres](captures/visa-jour.png)](captures/visa-jour.png)
 
 *Démonstration avec des favoris fictifs, une radio simulée et des prévisions fictives pour Paris. Clique sur une image pour l’agrandir.*

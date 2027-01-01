@@ -17,6 +17,8 @@ English · Français · Español · Deutsch · Português do Brasil
 
 A personal start page in one HTML file. Open it in your browser, drag in a link and pin it. Press **Space** to search. No account or build step is required. The code was generated entirely by AI with human direction and testing.
 
+![Nothing · Dot Matrix theme demo (dark & light, magnetic dot-matrix tiles, live radio VU-meter)](captures/demo-nothing.gif)
+
 ![Visa day theme with simulated weather and radio](captures/visa-jour.png)
 
 ## What’s new
