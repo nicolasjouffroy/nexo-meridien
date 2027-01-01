@@ -6,7 +6,7 @@
 
 **5.0 Bêta 25** · build 25 · branche `main` · [application en ligne](https://nicolasjouffroy.github.io/nexo-meridien/)
 
-Le dernier commit applicatif vérifié est [d7d95db](https://github.com/nicolasjouffroy/nexo-meridien/commit/d7d95db11c7543719eb722d5208dd02ce1907622). Il rétablit le flou gaussien sur les cinq effets, ralentit les animations des icônes et corrige le contraste de « Terminer » au survol.
+Le dernier commit applicatif vérifié est [e414870](https://github.com/nicolasjouffroy/nexo-meridien/commit/e4148704bc4563954a0281e5ab0bd375af36d2f4). Il synchronise la Lune du bandeau météo avec l’agenda.
 
 Pour vérifier si ce point de reprise est encore actuel, comparer [version.json](version.json) et le dernier commit qui touche `index.html`. Un commit de documentation peut être plus récent.
 
@@ -17,14 +17,11 @@ git status --short
 git diff HEAD -- index.html
 ```
 
-### Travail local en attente de publication
+### Lune du bandeau météo · Bêta 25
 
-La **Lune du bandeau météo** est présente dans la copie de travail de cette session. Un clone du commit ci-dessus ne contient pas cette modification. Conserver la copie locale ou son correctif avant de changer de poste.
-
-- Dans la copie modifiée, chercher `moonForDay(t)`. L’agenda (`astro`) et le bandeau (`skyLayer`) utilisent la même référence quotidienne, à 11 h UTC. Le bandeau choisit la date de la ville météo avec `wxDay(Date.now())`.
+- Chercher `moonForDay(t)`. L’agenda (`astro`) et le bandeau (`skyLayer`) utilisent la même référence quotidienne, à 11 h UTC. Le bandeau choisit la date de la ville météo avec `wxDay(Date.now())`.
 - SunCalc calcule la fraction éclairée hors ligne. Le croissant change de côté selon la phase. Le halo varie avec l’éclairement et les étoiles apparaissent par nuit claire. Les pictogrammes de prévision restent indépendants.
 - Repère vérifié dans Chromium pour la date du 1er janvier 2027 — dernier croissant, 33,7 % arrondis à 34 %. Les quatre phases principales ont aussi été simulées.
-- Avant publication, vérifier le changement de date dans deux fuseaux, les thèmes clair et sombre et la transition entre nuit et jour. Après publication, remplacer cette note par le lien du commit applicatif.
 
 ### Expériences et performances
 

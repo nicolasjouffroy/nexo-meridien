@@ -4,6 +4,9 @@
 
 ## Bêta 25
 
+Le bandeau météo affiche la même phase lunaire que l’agenda, avec un halo variable et des étoiles par nuit claire.
+
+
 - **Studio couleur** — Compose un dégradé à trois couleurs en mode Manuel, choisis une harmonie ou explore Inspiration. Verrouille une couleur pour conserver son code exact en générant d’autres palettes.
 - **Fonds et bandeau** — Essaie Plasma, Orbital ou Soie avec les effets Verre, Grain, Tramage, Demi-teinte et Dégradé. Ajuste la vitesse ou mets le mouvement en pause.
 - **Radio** — L’égaliseur visuel répartit les réactions sur six bandes, des graves aux aigus. Règle la sensibilité, l’attaque et le relâchement sans modifier le son.

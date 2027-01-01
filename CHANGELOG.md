@@ -4,6 +4,9 @@
 
 ## Beta 25
 
+The weather banner now shows the same Moon phase as the calendar, with a glow that varies with illumination and stars on clear nights.
+
+
 - **Color studio** — Build a three-color gradient in Manual, choose a harmony or try Inspiration. Lock a color to keep its exact hex value while generating new palettes.
 - **Background and banner** — Try Plasma, Orbital or Silk with Glass, Grain, Dither, Halftone and Gradient effects. Set the speed or pause motion.
 - **Radio** — The visual equalizer maps six frequency bands to motion. Adjust sensitivity, attack and release without changing the audio.
