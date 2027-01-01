@@ -6,7 +6,7 @@
   <strong>🖥️ Ordinateur de bureau uniquement</strong>
 </p>
 
-**5.0 · Bêta 25**  |  [English](README.md) · [Télécharger NEXO](https://github.com/nicolasjouffroy/nexo-meridien/raw/refs/heads/main/index.html) · [Nouveautés](CHANGELOG.fr.md) · [Contribuer](CONTRIBUTING.fr.md)
+**5.0 · Bêta 26**  |  [English](README.md) · [Télécharger NEXO](https://github.com/nicolasjouffroy/nexo-meridien/raw/refs/heads/main/index.html) · [Nouveautés](CHANGELOG.fr.md) · [Contribuer](CONTRIBUTING.fr.md)
 
 Français · English · Español · Deutsch · Português do Brasil
 
@@ -19,7 +19,7 @@ Français · English · Español · Deutsch · Português do Brasil
 *Démonstration avec des favoris fictifs, une radio simulée et des prévisions fictives pour Paris. Clique sur une image pour l’agrandir.*
 
 ## Nouveautés de la version 5.0
-### Bêta 25
+### Bêta 26
 
 Dans **Apparence → Animation des formes**, choisis **Animation uniquement avec la radio** pour figer les formes en pause, en sourdine ou si la station est indisponible. Quand tu changes d’onglet, NEXO suspend les animations et le VU-mètre. La radio continue de jouer.
 
@@ -43,7 +43,7 @@ Dans **Personnalisation → À propos**, retrouve la version installée, les cr�
 
 **Personnalisation → Général → Langues communautaires** permet de consulter le catalogue GitHub et d’installer plusieurs traductions. L’italien est en cours de traduction. L’import manuel fonctionne hors ligne. [Proposer une langue](CONTRIBUTING.fr.md) · [Lire les changements et les conseils de migration](CHANGELOG.fr.md)
 
-Choisis parmi 29 thèmes et règle séparément la langue, les unités météo et l’horloge. Les captures de la galerie ci-dessous illustrent aussi des versions antérieures.
+Choisis parmi 30 thèmes et règle séparément la langue, les unités météo et l’horloge. Les captures de la galerie ci-dessous illustrent aussi des versions antérieures.
 
 ## Ce que la capture ne montre pas
 

@@ -11,7 +11,7 @@
   <strong>🖥️ Desktop only · Ordinateur de bureau uniquement</strong>
 </p>
 
-**5.0 · Beta 25** · [Français](README.fr.md) · [Download index.html](https://github.com/nicolasjouffroy/nexo-meridien/raw/refs/heads/main/index.html) · [What’s new](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
+**5.0 · Beta 26** · [Français](README.fr.md) · [Download index.html](https://github.com/nicolasjouffroy/nexo-meridien/raw/refs/heads/main/index.html) · [What’s new](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
 
 English · Français · Español · Deutsch · Português do Brasil
 
@@ -20,7 +20,7 @@ A personal start page in one HTML file. Open it in your browser, drag in a link 
 ![Visa day theme with simulated weather and radio](captures/visa-jour.png)
 
 ## What’s new
-### Beta 25
+### Beta 26
 
 Under **Appearance → Shape motion**, choose **Animate only while the radio is playing** to freeze shapes when playback pauses, sound is muted or the station is unavailable. Switching tabs pauses animations and the VU meter while the radio keeps playing.
 
@@ -35,7 +35,7 @@ Open **Settings → About** to check your version, browse credits and visit the 
 
 - Switch between French, English, Spanish, German and Brazilian Portuguese. Choose temperature, clock, calendar and weather units independently. International weather uses the selected city’s time zone. School holidays cover France.
 - Pin tasks alongside bookmarks. Check steps directly in Bento or open the compact panel in the other seven layouts. Priorities and deadlines have separate indicators. Finishing the last step lets you keep the task open.
-- Search colour-coded notes and turn a note into a task. Explore 29 themes, day and night modes, the calendar, internet radio and its audio meters.
+- Search colour-coded notes and turn a note into a task. Explore 30 themes, day and night modes, the calendar, internet radio and its audio meters.
 
 ![Tasks with priority indicators](captures/taches-5.png)
 
