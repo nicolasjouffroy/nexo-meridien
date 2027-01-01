@@ -1,6 +1,11 @@
-# NEXO Méridien 5.0 · Beta 25
+# NEXO Méridien 5.0 · Beta 26
 
 [Français](CHANGELOG.fr.md) · [Home](README.md)
+
+## Beta 26
+
+- **New theme: Nothing · Dot Matrix** (under *Tech Inspirations*, 30 themes total) — dark charcoal & mineral paper light modes, frosted matte glass tiles (`18 px`), floating pill controls (`999 px`) with black/white active inversion, signal red `#D71921` accents, embedded offline `Doto` dot-matrix font (SIL OFL 1.1) for key numerals, and an original NEXO architectural SVG backdrop (`nothingArt`) fully compatible with animated generative backgrounds and the banner weather sky.
+- **Languages** — Updated all 5 built-in languages and the community template (1,265 keys, backward-compatible with 1,264-key packs).
 
 ## Beta 25
 

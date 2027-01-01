@@ -1246,7 +1246,7 @@
     "component_about_title": "Sobre",
     "component_about_beta": "Beta",
     "component_about_description": "Favoritos, tarefas, notas, calendário, clima e rádio em um arquivo HTML. Sem conta ou instalação. Código gerado integralmente por IA sob direção humana.",
-    "component_about_summary": "29 temas · 5 idiomas · 8 modos de exibição · Armazenamento local",
+    "component_about_summary": "30 temas · 5 idiomas · 8 modos de exibição · Armazenamento local",
     "component_about_check": "Verificar atualizações",
     "component_about_current": "Versão atualizada",
     "component_about_available": "Atualização disponível",
@@ -1266,6 +1266,7 @@
     "component_chart_forecast": "Previsão",
     "component_forecast_less": "Menos dias",
     "component_forecast_more": "Mais dias",
-    "component_eq_electro": "Eletrônica"
+    "component_eq_electro": "Eletrônica",
+    "ui_nothing_shape": "Fixo · Nothing · Matriz de pontos (18 px)"
   }
 }

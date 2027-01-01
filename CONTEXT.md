@@ -4,7 +4,9 @@
 
 ### Version publiée
 
-**5.0 Bêta 25** · build 25 · branche `main` · [application en ligne](https://nicolasjouffroy.github.io/nexo-meridien/)
+**5.0 Bêta 26** · build 26 · branche `main` · [application en ligne](https://nicolasjouffroy.github.io/nexo-meridien/)
+
+Nouveauté Bêta 26 : ajout du thème **Nothing · Dot Matrix** (index `29`, 30 thèmes / 10 systèmes de design), police `Doto` WOFF2 embarquée (SIL OFL 1.1), 1 265 clés i18n (rétrocompatible 1 264 clés).
 
 Le [commit applicatif 3d1f154](https://github.com/nicolasjouffroy/nexo-meridien/commit/3d1f1543b88166ed9a52f28ec2e08e952f6a2b5e) synchronise les langues et le modèle communautaire.
 

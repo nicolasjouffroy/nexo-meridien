@@ -1246,7 +1246,7 @@
     "component_about_title": "Über NEXO",
     "component_about_beta": "Beta",
     "component_about_description": "Lesezeichen, Aufgaben, Notizen, Kalender, Wetter und Radio in einer HTML-Datei. Ohne Konto oder Installation. Code vollständig von KI unter menschlicher Leitung erstellt.",
-    "component_about_summary": "29 Designs · 5 Sprachen · 8 Ansichten · Lokale Speicherung",
+    "component_about_summary": "30 Designs · 5 Sprachen · 8 Ansichten · Lokale Speicherung",
     "component_about_check": "Nach Updates suchen",
     "component_about_current": "Aktuell",
     "component_about_available": "Update verfügbar",
@@ -1266,6 +1266,7 @@
     "component_chart_forecast": "Vorhersage",
     "component_forecast_less": "Weniger Tage",
     "component_forecast_more": "Mehr Tage",
-    "component_eq_electro": "Elektro"
+    "component_eq_electro": "Elektro",
+    "ui_nothing_shape": "Fest · Nothing · Punktmatrix (18 px)"
   }
 }

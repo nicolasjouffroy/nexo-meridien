@@ -1,6 +1,11 @@
-# NEXO Méridien 5.0 · Bêta 25
+# NEXO Méridien 5.0 · Bêta 26
 
 [English](CHANGELOG.md) · [Accueil](README.fr.md)
+
+## Bêta 26
+
+- **Nouveau thème : Nothing · Dot Matrix** (dans *Inspirations Tech*, 30 thèmes au total) — modes Nuit charbon et Jour papier minéral, vignettes en verre fumé mat (`18 px`), barres et onglets en pilules (`999 px`) avec inversion noir ↔ blanc sur les états actifs, micro-signaux rouge `#D71921`, police matricielle `Doto` embarquée hors-ligne (SIL OFL 1.1) sur les chiffres clés, et décor architectural SVG original NEXO (`nothingArt`) compatible avec les fonds génératifs animés et le ciel météo du bandeau.
+- **Langues** — Synchronisation des 5 langues intégrées et du modèle communautaire (1 265 clés, rétrocompatible avec les packs à 1 264 clés).
 
 ## Bêta 25
 

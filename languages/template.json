@@ -1246,7 +1246,7 @@
     "component_about_title": "À propos",
     "component_about_beta": "Bêta",
     "component_about_description": "Favoris, tâches, notes, agenda, météo et radio dans un seul fichier HTML. Sans compte ni installation. Code entièrement généré par IA sous direction humaine.",
-    "component_about_summary": "29 thèmes · 5 langues · 8 vues · Stockage local",
+    "component_about_summary": "30 thèmes · 5 langues · 8 vues · Stockage local",
     "component_about_check": "Vérifier les mises à jour",
     "component_about_current": "Version à jour",
     "component_about_available": "Mise à jour disponible",
@@ -1266,6 +1266,7 @@
     "component_chart_forecast": "Prévisions",
     "component_forecast_less": "Moins de jours",
     "component_forecast_more": "Plus de jours",
-    "component_eq_electro": "Électro"
+    "component_eq_electro": "Électro",
+    "ui_nothing_shape": "Fixe · Nothing · Matrice de points (18 px)"
   }
 }
