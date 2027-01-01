@@ -1,5 +1,5 @@
 <!doctype html><html lang="fr"><meta charset=utf-8>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-f/qoYHM5wtRaBfbgITbZngWCXC52BNWZcasvEkdWJlQ='; script-src-attr 'none'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src https: http:; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/version.json https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/languages/ https://www.franceinfo.fr https://www.economie.gouv.fr https://api.met.no https://api.open-meteo.com https://geocoding-api.open-meteo.com https://geo.api.gouv.fr https://de1.api.radio-browser.info https://fr1.api.radio-browser.info https://at1.api.radio-browser.info">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-DRrpFWHJdd2y1xr+v9tMGohF03P8jGXS5ZMMHmP2Av8='; script-src-attr 'none'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; media-src https: http:; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/version.json https://raw.githubusercontent.com/nicolasjouffroy/nexo-meridien/main/languages/ https://www.franceinfo.fr https://www.economie.gouv.fr https://api.met.no https://api.open-meteo.com https://geocoding-api.open-meteo.com https://geo.api.gouv.fr https://de1.api.radio-browser.info https://fr1.api.radio-browser.info https://at1.api.radio-browser.info">
 <meta name="referrer" content="no-referrer"><meta http-equiv="x-dns-prefetch-control" content="off">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>NEXO Méridien · Égaliseur</title><meta name="theme-color" content="#0d1117"><link rel="icon" sizes="any" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9IiMxMDI0NDIiLz48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iMjEiIGhlaWdodD0iMjEiIHJ4PSI2IiBmaWxsPSIjNTJlZmQxIi8+PHJlY3QgeD0iOCIgeT0iMzUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjYiIGZpbGw9IiM2NGFjZmYiLz48cmVjdCB4PSIzNSIgeT0iMzUiIHdpZHRoPSIyMSIgaGVpZ2h0PSIyMSIgcng9IjYiIGZpbGw9IiNhZDlhZmEiLz48cGF0aCBkPSJNNDUgNFE0OCAxNiA2MCAxOVE0OCAyMiA0NSAzNFE0MiAyMiAzMCAxOVE0MiAxNiA0NSA0IiBmaWxsPSIjZmZmIi8+PC9zdmc+">
 <!--Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)
@@ -1418,7 +1418,7 @@ body.light main section #trend{color:var(--reading);opacity:1}
 body.light main section #sky-banner{opacity:.58}
 body.light #dayStrip[data-backup=due]{--reminder:#713600}
 body.light #dayStrip[data-backup=late]{--reminder:#861e29}
-body.asleep *,body.asleep *::before,body.asleep *::after{animation-play-state:paused!important}
+body.asleep,body.asleep::before,body.asleep::after,body.asleep *,body.asleep *::before,body.asleep *::after{animation-play-state:paused!important}
 /* Contour stable pour les angles découpés. Incliner uniquement le contenu. */
 body :is(#grid,#sampleTiles>div):is([data-shape=visa],[data-shape=amd]) :is(article,.spec).tilted{rotate:none}
 body :is(#grid,#sampleTiles>div):is([data-shape=visa],[data-shape=amd]) :is(article,.spec)::after{content:none}
@@ -3725,7 +3725,7 @@ const $=s=>document.querySelector(s),I={
  "eye-off":lucide("eye-off","<path d='M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.8 10.8 0 0 1-1.444 2.49'/><path d='M14.084 14.158a3 3 0 0 1-4.242-4.242'/><path d='M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143'/><path d='m2 2 20 20'/>"),
  "external-link":lucide("external-link","<path d='M15 3h6v6'/><path d='M10 14 21 3'/><path d='M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6'/>"),
  "check":lucide("check","<path d='M20 6 9 17l-5-5'/>")
-},defaults={apps:[],zoom:135,cols:5,gap:12,radius:16,seconds:true,sort:0,view:0,alpha:1},dlg=$('dialog'),q=$('#q'),grid=$('#grid')
+},defaults={wallMotion:'radio',apps:[],zoom:135,cols:5,gap:12,radius:16,seconds:true,sort:0,view:0,alpha:1},dlg=$('dialog'),q=$('#q'),grid=$('#grid')
 // Garder un profil distinct pour les éditions vierges, personnelles et renommées.
 const key='nexo:v3:'+location.pathname.replace(/\/NEXO-Meridien-(?:3|4)(?:\.\d+)+\.html$/i,'/NEXO-Meridien-v3.html')
 function validZone(z){
@@ -4281,7 +4281,7 @@ function normalizeState(raw,report){
   categoryOrder:['manual','az','za','more','less'],mode:['auto','solar','day','night','system'],zone:['A','B','C','off'],
   letterMode:['hybrid','click'],tileStyle:['adaptive','custom','uniform',...fixedShapes],
   tileMotion:['off','soft','premium'],beamColor:['auto','colorful','mono','ocean','sunset','forest','candy','ice','gold'],beamStyle:['comet','photon','plasma','prism','eclipse','breath','magnet','md','sm','line','pulse-inner','pulse-outside'],hoverStyle:['beam','classic','satin','signature','magnetic'],
-  wallMotion:['on','background','pause'],wallPalette:['theme','silk','canyon','lagoon','boreal','orchid','sunset','forest','custom'],finish:['none','glass','grain','dither','halftone','gradient'],geometry:['random','1','2','3','4','5','6','7','8','9','10','11','12','13','mix'],styleGlow:['fixed','animated','generated'],
+  wallMotion:['on','background','radio','pause'],wallPalette:['theme','silk','canyon','lagoon','boreal','orchid','sunset','forest','custom'],finish:['none','glass','grain','dither','halftone','gradient'],geometry:['random','1','2','3','4','5','6','7','8','9','10','11','12','13','mix'],styleGlow:['fixed','animated','generated'],
   skyPower:['static','off','soft','full'],skyZone:['banner','back','both'],curve:['quiet','live','off'],
   curveHeight:['dynamic','compact','standard','comfort'],skyIcons:['dynamic','quiet','off'],backupDays:[0,3,7,14,30]}
  for(const [k,allowed] of Object.entries(options))if(allowed.includes(raw[k]))o[k]=raw[k]
@@ -5575,7 +5575,7 @@ function syncMode(){
  if(document.body.classList.contains('light')!==dayMode())changeLight(()=>{paint()})
 }
 systemDark.addEventListener('change',syncMode)
-document.addEventListener('visibilitychange',syncMode)
+// syncVisibility calls tick on return, which checks the theme.
 function appearance(){
  modal('Apparence','<label>Mode<select id=mode><option value=day>Jour</option><option value=night>Nuit</option><option value=auto>Automatique selon l’heure</option><option value=solar>Automatique · Soleil</option><option value=system>Suivre le système</option></select></label><div id=hours><div class=row>'+field('sunrise','Début du jour',S.sunrise||'07:00','time')+field('sunset','Début de la nuit',S.sunset||'19:00','time')+'</div><small>Heure locale de cet ordinateur</small></div><div class=row id=picks></div><div id=gallery></div><div class=row>'+btn('','Annuler','close','Annuler')+btn('check','Appliquer','commitTheme','Appliquer','primary push')+'</div>')
  const mode=$('#mode')
@@ -6011,16 +6011,16 @@ function eqTransform(i,p,now){
 
 function wallMotionField(){
  const labels={
- fr:'Animation des formes|Fond et bandeau animés|Fond fixe · bandeau animé|Tout figer · économie CPU',
- en:'Shape motion|Animate background and banner|Still background · animated banner|Freeze both · save CPU',
- es:'Movimiento de formas|Animar fondo y cabecera|Fondo fijo · cabecera animada|Pausar ambos · ahorrar CPU',
- de:'Bewegung der Formen|Hintergrund und Banner animieren|Nur Banner animieren|Beide anhalten · CPU sparen',
- 'pt-BR':'Movimento das formas|Animar fundo e cabeçalho|Fundo fixo · cabeçalho animado|Pausar ambos · poupar CPU'
+ fr:'Animation des formes|Fond et bandeau animés|Fond fixe · bandeau animé|Animation uniquement avec la radio|Tout figer · économie CPU',
+ en:'Shape motion|Animate background and banner|Still background · animated banner|Animate only while the radio is playing|Freeze both · save CPU',
+ es:'Movimiento de formas|Animar fondo y cabecera|Fondo fijo · cabecera animada|Animar solo al escuchar la radio|Pausar ambos · ahorrar CPU',
+ de:'Bewegung der Formen|Hintergrund und Banner animieren|Nur Banner animieren|Nur bei laufendem Radio animieren|Beide anhalten · CPU sparen',
+ 'pt-BR':'Movimento das formas|Animar fundo e cabeçalho|Fundo fixo · cabeçalho animado|Animar apenas ao ouvir rádio|Pausar ambos · poupar CPU'
  }
  const [title,...names]=(labels[nxLang.active()]||labels.en).split('|')
  const speed=({fr:'Vitesse du mouvement',es:'Velocidad del movimiento',de:'Bewegungsgeschwindigkeit','pt-BR':'Velocidade do movimento'})[nxLang.active()]||'Motion speed'
  const [pulse,power,test]=({fr:'Onde musicale · radio|Intensité de l’onde|Tester',de:'Musikwelle · Radio|Wellenstärke|Testen',es:'Onda musical · radio|Intensidad de onda|Probar','pt-BR':'Onda musical · rádio|Intensidade da onda|Testar'}[nxLang.active()]||'Music wave · radio|Wave intensity|Test').split('|')
- return '<div id="shapeControls"><label id="wallMotionLabel">'+title+'<select id="fwallMotion">'+['on','background','pause'].map((key,i)=>'<option value="'+key+'"'+(key===S.wallMotion?' selected':'')+'>'+names[i]+'</option>').join('')+'</select></label><label id="speedLabel"><span>'+speed+'</span><input id="fwallSpeed" type="range" min="10" max="300" step="10" value="'+(S.wallSpeed??100)+'"><output id="speedValue" for="fwallSpeed"></output></label><div class="waveHeader">'+check('wallPulse',pulse,S.wallPulse!==false)+'<button type="button" id="waveTest">'+test+'</button></div><div class="waveRow"><label for="fwavePower">'+power+'</label><input id="fwavePower" type="range" min="5" max="100" step="5" value="'+(S.wavePower??65)+'"><output id="waveValue" for="fwavePower"></output></div>'+eqUI()+'</div>'
+ return '<div id="shapeControls"><label id="wallMotionLabel">'+title+'<select id="fwallMotion">'+['on','background','radio','pause'].map((key,i)=>'<option value="'+key+'"'+(key===(S.wallMotion??'radio')?' selected':'')+'>'+names[i]+'</option>').join('')+'</select></label><label id="speedLabel"><span>'+speed+'</span><input id="fwallSpeed" type="range" min="10" max="300" step="10" value="'+(S.wallSpeed??100)+'"><output id="speedValue" for="fwallSpeed"></output></label><div class="waveHeader">'+check('wallPulse',pulse,S.wallPulse!==false)+'<button type="button" id="waveTest">'+test+'</button></div><div class="waveRow"><label for="fwavePower">'+power+'</label><input id="fwavePower" type="range" min="5" max="100" step="5" value="'+(S.wavePower??65)+'"><output id="waveValue" for="fwavePower"></output></div>'+eqUI()+'</div>'
 }
 function finishPicker(){
  const labels={
@@ -6089,8 +6089,12 @@ function advanceRipple(dt,now){
   drive=ripple[i]
  }
 }
+function selectedShapeMotion(){
+ return (previewGlow||glowMode())==='generated'?(motionDraft??S.wallMotion??'radio'):'on'
+}
 function shapeMotion(){
- return (previewGlow||glowMode())==='generated'?(motionDraft??S.wallMotion??'on'):'on'
+ const mode=selectedShapeMotion()
+ return mode==='radio'?'on':mode
 }
 let previewGlow=null,previewGeometry=null
 function previewSpeed(){
@@ -6102,12 +6106,12 @@ function previewSpeed(){
  slider.disabled=val('wallMotion')==='pause'
  pulseDraft=yes('wallPulse')
  const power=$('#fwavePower'),test=$('#waveTest')
- $('#fwallPulse').disabled=val('wallMotion')!=='on'||reducedMotion.matches||!yes('ambient')
+ $('#fwallPulse').disabled=!['on','radio'].includes(val('wallMotion'))||reducedMotion.matches||!yes('ambient')
  power.disabled=test.disabled=!pulseDraft||$('#fwallPulse').disabled
  $('#visualEQ').disabled=power.disabled
  powerDraft=power.valueAsNumber
  $('#waveValue').value=powerDraft+' %'
- test.onclick=()=>{waveStart=performance.now()}
+ test.onclick=()=>{waveStart=performance.now();syncRadioShapes()}
  shadeRange(power)
  shadeRange(slider)
 }
@@ -6123,14 +6127,14 @@ function previewAmbient(e){
  const last=previewGlow||glowMode()
  previewGlow=val('styleGlow')
  const nextMotion=val('wallMotion')
- const motionChanged=nextMotion!==(motionDraft??S.wallMotion??'on')
+ const motionChanged=nextMotion!==(motionDraft??S.wallMotion??'radio')
  motionDraft=nextMotion
  if(last!==previewGlow||motionChanged)syncRibbon()
  setAmbient(yes('ambient'),val('fog'),val('strength'),val('finish'),val('styleGlow'),val('wallPalette'),readStops())
  if(!radioVizRaf&&radioStatus==='playing'&&usesWave())radioVizSync()
 }
 dlg.addEventListener('close',()=>{
- const changed=previewGlow!==null&&(previewGlow!==glowMode()||previewGeometry!==null||motionDraft!==(S.wallMotion??"on"))
+ const changed=previewGlow!==null&&(previewGlow!==glowMode()||previewGeometry!==null||motionDraft!==(S.wallMotion??"radio"))
  motionDraft=null
  eqDraft=null;eqBands.fill(0);eqBase.fill(0)
  speedDraft=null;powerDraft=pulseDraft=null;waveStart=-Infinity
@@ -6487,6 +6491,14 @@ const aurora=[...document.querySelectorAll('#waves span')].map((el,i)=>{
   if(!holdBackdrop||!dt)layer.style.transform=el.style.transform
  }
 })
+let radioStatus='idle'
+function radioShapesActive(now){
+ return (radioStatus==='playing'&&!radioAudio.paused&&!radioAudio.muted&&radioAudio.volume>0&&!radioAudio.ended)||
+  (usesWave()&&now-waveStart<((eqDraft??S.visualEQ)?.mode?3300:2000))
+}
+function syncRadioShapes(){
+ if(selectedShapeMotion()==='radio')scheduleRibbon()
+}
 let auroraFrame=0,previousTime=0,isScrolling=false,scrollIdle=0
 window.addEventListener('scroll',()=>{
  isScrolling=true;clearTimeout(scrollIdle)
@@ -6512,6 +6524,7 @@ function moveBackground(){
  }
 }
 function drift(now){
+ if(selectedShapeMotion()==='radio'&&!radioShapesActive(now)){auroraFrame=0;return}
  const rate=(previewGlow||glowMode())==='generated'?Math.min(30,S.fps||60):(S.fps||60)
  if(isScrolling||now-previousTime<1000/rate-1){auroraFrame=requestAnimationFrame(drift);return}
  const dt=Math.min(80,Math.max(0,now-previousTime))
@@ -6524,20 +6537,27 @@ function drift(now){
  if(!holdBackdrop||((previewGlow||glowMode())==='generated'&&shapeMotion()==='on')||!$('section').classList.contains('weatherScene'))aurora.forEach(update=>update(dt))
  auroraFrame=requestAnimationFrame(drift)
 }
+function ribbonEnabled(){
+ return shapeMotion()!=='pause'&&(S.motion||S.pace)!=='still'&&(previewGlow||glowMode())!=='fixed'&&(!reducedMotion.matches||S.forceRibbon)&&!document.hidden&&!S.focus
+}
 function syncRibbon(){
  advanceRipple(0,0)
- const active=shapeMotion()!=='pause'&&(S.motion||S.pace)!=='still'&&(previewGlow||glowMode())!=='fixed'&&(!reducedMotion.matches||S.forceRibbon)&&!document.hidden&&!S.focus
+ const active=ribbonEnabled()
  if(!active||S.followMouse===false||reducedMotion.matches){
   releaseGlow();pointerGlow.x=pointerGlow.y=0
  }
  moveBackground()
  aurora.forEach(update=>update(0))
+ scheduleRibbon()
+}
+function scheduleRibbon(){
+ const active=ribbonEnabled()&&(selectedShapeMotion()!=='radio'||radioShapesActive(performance.now()))
  if(active&&!auroraFrame){previousTime=performance.now();auroraFrame=requestAnimationFrame(drift)}
  if(!active&&auroraFrame){cancelAnimationFrame(auroraFrame);auroraFrame=0}
 }
 aurora.forEach(update=>update(0))
 reducedMotion.addEventListener('change',syncRibbon)
-document.addEventListener('visibilitychange',syncRibbon)
+document.addEventListener('visibilitychange',scheduleRibbon)
 for(const [id,icon] of [['sort','arrow-up-down'],['view','grid-2x2']]){
  const parent=$('#'+id).parentNode
  if(!parent.querySelector('svg'))parent.insertAdjacentHTML('afterbegin',I[icon])
@@ -10815,9 +10835,9 @@ function weatherDetails(){
   displayDays()
  }
 }
-let weatherInterval
+let weatherInterval,clockInterval,newsInterval
 function syncVisibility(){
- clearInterval(weatherInterval)
+ clearInterval(weatherInterval);clearInterval(clockInterval);clearInterval(newsInterval)
  document.body.classList.toggle('asleep',document.hidden)
  if(document.hidden){
   // Invalider les réponses tardives sans effacer les échéances des caches.
@@ -10828,6 +10848,8 @@ function syncVisibility(){
   return
  }
  tick();syncWeather();syncPress()
+ clockInterval=setInterval(tick,1000)
+ newsInterval=setInterval(rotateVisibleNews,12000)
  weatherInterval=setInterval(()=>syncWeather(),60000)
 }
 document.addEventListener('visibilitychange',syncVisibility)
@@ -11065,7 +11087,7 @@ function renderJournal(){
  $('#pressJournal').innerHTML='<div class="row pressTabs">'+['Tous',...topics.map(t=>t[0])].map((t,i)=>btn('',nxLang.text(t),'filterPress:'+i+'',nxLang.text(t),(pressFilter||'Tous')===t?'on':'')).join('')+'</div><div class="row pressTools"><small>'+(esc(pressBusy?nxLang.text('Actualisation…'):times.length?nxLang.text('Dernier relevé')+' · '+pressAge(Math.max(...times)):nxLang.text('Aucun relevé')))+'</small><button class=push data-action="refreshNews" '+(pressBusy?'disabled':'')+'>'+esc(nxLang.text("Actualiser"))+'</button>'+btn('settings',nxLang.text('Réglages de la veille'),'editPress')+'</div>'+(pressErrors.length?'<p>'+esc(nxLang.text("Flux indisponibles"))+' · '+esc(pressErrors.map(nxLang.text).join(', '))+'. '+esc(nxLang.text("Mise à jour suspendue pour ces flux. Clique sur Actualiser pour réessayer."))+'</p>':'')+'<div class=pressList>'+(!list.length&&!pressBusy?'<p>'+esc(nxLang.text("Aucun titre récent pour cette sélection."))+'</p>':'')+list.map(x=>'<a href="'+esc(x.url)+'" target=_blank rel="noopener noreferrer"><small>'+esc(nxLang.text(pressFilter||x.topic))+' · '+esc(x.source)+' · '+pressAge(x.time)+'</small>'+esc(x.title)+ '<span style="font-family:Arial,sans-serif"> ↗</span></a>').join('')+'</div><div class="row pressSources">'+esc(nxLang.text("Flux directs"))+' '+selectedFeeds().map(([t,q])=>'<a target=_blank rel="noopener noreferrer" href="'+esc(q)+'">'+esc(nxLang.text(t))+ '<span style="font-family:Arial,sans-serif"> ↗</span></a>').join('')+'</div>'
 }
 function filterPress(i){pressFilter=i?pressTopics()[i-1][0]:'';renderJournal()}
-setInterval(()=>{if(!newsLine.hidden&&!document.hidden&&!dlg.open&&!pressPaused&&Date.now()>=latestUntil&&!reducedMotion.matches&&!newsLine.matches(':hover')&&!newsLine.querySelector(':focus-visible')&&pressList.length>1)paintPress(1)},12000)
+function rotateVisibleNews(){if(!newsLine.hidden&&!document.hidden&&!dlg.open&&!pressPaused&&Date.now()>=latestUntil&&!reducedMotion.matches&&!newsLine.matches(':hover')&&!newsLine.querySelector(':focus-visible')&&pressList.length>1)paintPress(1)}
 let skyTrial='',trialTimer,trialScroll
 function trySky(){
  skyTrial=$('#skyDemo').value
@@ -11169,6 +11191,7 @@ function skyLayer(canvas,zone){
   }
  }
  function update(){
+  if(document.hidden){cancelAnimationFrame(frame);frame=last=0;return}
   const power=demo?$('#fskyPower').value:(S.skyPower||'soft')
   const area=S.skyZone||'banner'
   const k=demo?$('#skyDemo').value:zone==='banner'?skyTrial:''
@@ -11401,7 +11424,7 @@ function syncAtmosphericSky(){
   document.body.removeAttribute('data-frost')
  }
 }
-function refreshSky(){syncAtmosphericSky();skyLayers.forEach(update=>update());if(dlg.open)$('#skyDemo')?.onchange?.()}
+function refreshSky(){if(!document.hidden)syncAtmosphericSky();skyLayers.forEach(update=>update());if(dlg.open)$('#skyDemo')?.onchange?.()}
 function initSkyDemo(){
  $('#fskyPower').value=S.skyPower||'soft'
  $('#fskyZone').value=S.skyZone||'banner'
@@ -11411,8 +11434,13 @@ function initSkyDemo(){
  preview()
 }
 new MutationObserver(refreshSky).observe(dlg,{attributes:true,attributeFilter:['open']})
-setInterval(refreshSky,60000)
-document.addEventListener('visibilitychange',refreshSky)
+let skyInterval
+function syncSkyVisibility(){
+ clearInterval(skyInterval)
+ refreshSky()
+ if(!document.hidden)skyInterval=setInterval(refreshSky,60000)
+}
+document.addEventListener('visibilitychange',syncSkyVisibility)
 window.addEventListener('resize',refreshSky)
 reducedMotion.addEventListener('change',refreshSky)
 // Une seule ligne suit le survol sans modifier le filtre actif.
@@ -11489,7 +11517,7 @@ const radioCountries=[
  ['MX','Mexique'],['AU','Australie'],['MA','Maroc'],['GR','Grèce'],['IE','Irlande']
 ]
 const radioGenres=['','jazz','lofi','chillout','classical','electronic','rock','pop','news','ambient','hiphop','soul','funk','reggae','world']
-let radioCurrent=null,radioStatus='idle',radioError='',radioQueue=[],radioTab='explore',radioPreset='top-fr'
+let radioCurrent=null,radioError='',radioQueue=[],radioTab='explore',radioPreset='top-fr'
 let radioItems=[],radioBusy=false,radioListErr='',radioAbort=null,radioTimeout=0,radioSearchTimer=0
 let radioQuery='',radioCountry='',radioGenre=''
 let radioBackdropKey=''
@@ -11837,6 +11865,7 @@ function updateRadioButton(){
  b.title=radioCurrent?(radioCurrent.name+(playing?' · '+nxLang.text('En direct'):' · '+nxLang.text('En pause'))+' — Radio (R)'):nxLang.tr('radio')
 }
 function renderRadioDock(){
+ syncRadioShapes()
  const cfg=radioCfg()
  if(!radioCurrent){
   motion41.radio(null,'idle',false);radioDock.hidden=true
@@ -12050,6 +12079,7 @@ function radioMoveFav(i,dir){
  save();renderRadioPanel()
 }
 for(const el of [radioPlainAudio,radioCorsAudio]){
+ for(const event of ['volumechange','ended','pause'])el.addEventListener(event,syncRadioShapes)
  el.addEventListener('playing',()=>{
   if(el!==radioAudio||el.paused||!radioCurrent)return
   clearTimeout(radioTimeout);radioStatus='playing';radioError=''
@@ -12541,7 +12571,7 @@ async function motionCopy(text,label=text){
  catch{cmdToast(nxLang.text('Copie indisponible')+' · '+label)}
 }
 
-initState();draw();initCategoryLine();backupReady=true;trackBackup();refreshSky();syncVisibility();setInterval(tick,1000);offerRadioReturn()
+initState();draw();initCategoryLine();backupReady=true;trackBackup();syncSkyVisibility();syncVisibility();offerRadioReturn()
 
 /* ═══════════════════════════════════════════════════════════════════════════
    Méridien 4.4.3 · Palette de commandes unifiée (>, ?, = / calcul) & Mode Zen
